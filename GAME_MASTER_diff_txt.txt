@@ -1,674 +1,482 @@
---- GAME_MASTER_old.txt	2026-12-03 19:18:47.878766407 +0100
-+++ GAME_MASTER.txt	2026-12-04 12:13:43.390456155 +0100
-@@ -90582,13 +90582,13 @@
-       movementId: 597
-       animationId: 5
-       pokemonType: POKEMON_TYPE_NORMAL
--      power: 120
-+      power: 125
-       accuracyChance: 1
-       vfxName: "techno_blast_normal"
--      durationMs: 2000
-+      durationMs: 3000
-       damageWindowStartMs: 1600
-       damageWindowEndMs: 2000
--      energyDelta: -100
-+      energyDelta: -33
+--- GAME_MASTER_old.txt	2026-12-04 12:13:43.000000000 +0100
++++ GAME_MASTER.txt	2026-12-05 19:33:03.550955447 +0100
+@@ -48704,7 +48704,7 @@
+       rvnVersion: 1
+       maxPlayersPerBreadDoughLobby: 100
+       maxRemotePlayersPerBreadDoughLobby: 100
+-      maxRemoteBreadBattlePassesAllowed: 10
++      maxRemoteBreadBattlePassesAllowed: 20
+       maxNumFriendInvitesToBreadDoughLobbyPerAction: 10
+       fetchProfileFromSocialEnabled: true
+       maxPlayersToPrepareBreadDoughLobby: 98
+@@ -90483,25 +90483,6 @@
+   }
+ }
+ template {
+-  template_id: "general2.ticket.9"
+-  data {
+-    template_id: "general2.ticket.9"
+-    iapItemDisplay {
+-      sku: "pgorelease.general2.ticket.9"
+-      category: IAP_CATEGORY_GLOBAL_EVENT_TICKET
+-      sortOrder: 2
+-      spriteId: "general2.ticket.9"
+-      title: "inteleon_gmax_2026_ticket_title"
+-      description: "inteleon_gmax_2026_ticket_description"
+-      skuEnableTime: "2019-03-14T08:00:00"
+-      skuDisableTime: "2026-12-05T17:00:00"
+-      skuEnableTimeUtcMs: 1552550400000
+-      skuDisableTimeUtcMs: 1796490000000
+-      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fbda72c6e_PGO-MCS_GMAX_Inteleon_v1_1024x576.jpg"
+-    }
+-  }
+-}
+-template {
+   template_id: "V0980_POKEMON_CLODSIRE_WINTER_2026_01"
+   data {
+     template_id: "V0980_POKEMON_CLODSIRE_WINTER_2026_01"
+@@ -165917,7 +165898,6 @@
+       }
+       timePeriodCounters {
+         playerActivity {
+-          limit: 500
+         }
+       }
+       hideItemInInventory: true
+@@ -203130,7 +203110,7 @@
+     template_id: "REMOTE_RAID_LIMIT_SETTINGS"
+     squashSettings {
+       enabled: true
+-      dailySquashLimit: 10
++      dailySquashLimit: 20
      }
    }
  }
-@@ -499988,9 +499988,9 @@
-     combat_move {
-       uniqueId: 597
-       type: POKEMON_TYPE_NORMAL
--      power: 120
-+      power: 75
-       vfxName: "techno_blast_normal"
--      energyDelta: -55
-+      energyDelta: -40
+@@ -240304,7 +240284,7 @@
+     iapItemDisplay {
+       sku: "STICKER_8ANNIV_1.3"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 990
++      sortOrder: 1000
      }
    }
  }
-@@ -515611,7 +515611,624 @@
+@@ -240315,7 +240295,7 @@
+     iapItemDisplay {
+       sku: "STICKER_8ANNIV_1.5"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 989
++      sortOrder: 999
      }
    }
  }
--batch_id: 1796291780960
-+template {
-+  template_id: "BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION"
-+  data {
-+    template_id: "BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION"
-+    badgeSettings {
-+      badgeType: 6445
-+      badgeRank: 2
-+      targets: 100
-+      eventBadge: true
-+    }
-+  }
-+}
-+template {
-+  template_id: "BADGE_GO_TOUR_2027_GLOBAL_SUN_VERSION"
-+  data {
-+    template_id: "BADGE_GO_TOUR_2027_GLOBAL_SUN_VERSION"
-+    badgeSettings {
-+      badgeType: 6444
-+      badgeRank: 2
-+      targets: 100
-+      eventBadge: true
-+    }
-+  }
-+}
-+template {
-+  template_id: "BADGE_GO_TOUR_2027_ISLAND_CHALLENGE_CHAMPION"
-+  data {
-+    template_id: "BADGE_GO_TOUR_2027_ISLAND_CHALLENGE_CHAMPION"
-+    badgeSettings {
-+      badgeType: 6447
-+      badgeRank: 2
-+      targets: 100
-+      eventBadge: true
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0598_MOVE_MULTI_ATTACK_FIGHTING"
-+  data {
-+    template_id: "COMBAT_V0598_MOVE_MULTI_ATTACK_FIGHTING"
-+    combat_move {
-+      uniqueId: 598
-+      type: POKEMON_TYPE_FIGHTING
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0599_MOVE_MULTI_ATTACK_FLYING"
-+  data {
-+    template_id: "COMBAT_V0599_MOVE_MULTI_ATTACK_FLYING"
-+    combat_move {
-+      uniqueId: 599
-+      type: POKEMON_TYPE_FLYING
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0600_MOVE_MULTI_ATTACK_POISON"
-+  data {
-+    template_id: "COMBAT_V0600_MOVE_MULTI_ATTACK_POISON"
-+    combat_move {
-+      uniqueId: 600
-+      type: POKEMON_TYPE_POISON
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0601_MOVE_MULTI_ATTACK_GROUND"
-+  data {
-+    template_id: "COMBAT_V0601_MOVE_MULTI_ATTACK_GROUND"
-+    combat_move {
-+      uniqueId: 601
-+      type: POKEMON_TYPE_GROUND
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0602_MOVE_MULTI_ATTACK_ROCK"
-+  data {
-+    template_id: "COMBAT_V0602_MOVE_MULTI_ATTACK_ROCK"
-+    combat_move {
-+      uniqueId: 602
-+      type: POKEMON_TYPE_ROCK
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0603_MOVE_MULTI_ATTACK_BUG"
-+  data {
-+    template_id: "COMBAT_V0603_MOVE_MULTI_ATTACK_BUG"
-+    combat_move {
-+      uniqueId: 603
-+      type: POKEMON_TYPE_BUG
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0604_MOVE_MULTI_ATTACK_GHOST"
-+  data {
-+    template_id: "COMBAT_V0604_MOVE_MULTI_ATTACK_GHOST"
-+    combat_move {
-+      uniqueId: 604
-+      type: POKEMON_TYPE_GHOST
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0605_MOVE_MULTI_ATTACK_STEEL"
-+  data {
-+    template_id: "COMBAT_V0605_MOVE_MULTI_ATTACK_STEEL"
-+    combat_move {
-+      uniqueId: 605
-+      type: POKEMON_TYPE_STEEL
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0606_MOVE_MULTI_ATTACK_FIRE"
-+  data {
-+    template_id: "COMBAT_V0606_MOVE_MULTI_ATTACK_FIRE"
-+    combat_move {
-+      uniqueId: 606
-+      type: POKEMON_TYPE_FIRE
-+      power: 75
-+      vfxName: "techno_blast_burn"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0607_MOVE_MULTI_ATTACK_WATER"
-+  data {
-+    template_id: "COMBAT_V0607_MOVE_MULTI_ATTACK_WATER"
-+    combat_move {
-+      uniqueId: 607
-+      type: POKEMON_TYPE_WATER
-+      power: 75
-+      vfxName: "techno_blast_water"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0608_MOVE_MULTI_ATTACK_GRASS"
-+  data {
-+    template_id: "COMBAT_V0608_MOVE_MULTI_ATTACK_GRASS"
-+    combat_move {
-+      uniqueId: 608
-+      type: POKEMON_TYPE_GRASS
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0609_MOVE_MULTI_ATTACK_ELECTRIC"
-+  data {
-+    template_id: "COMBAT_V0609_MOVE_MULTI_ATTACK_ELECTRIC"
-+    combat_move {
-+      uniqueId: 609
-+      type: POKEMON_TYPE_ELECTRIC
-+      power: 75
-+      vfxName: "techno_blast_shock"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0610_MOVE_MULTI_ATTACK_PSYCHIC"
-+  data {
-+    template_id: "COMBAT_V0610_MOVE_MULTI_ATTACK_PSYCHIC"
-+    combat_move {
-+      uniqueId: 610
-+      type: POKEMON_TYPE_PSYCHIC
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0611_MOVE_MULTI_ATTACK_ICE"
-+  data {
-+    template_id: "COMBAT_V0611_MOVE_MULTI_ATTACK_ICE"
-+    combat_move {
-+      uniqueId: 611
-+      type: POKEMON_TYPE_ICE
-+      power: 75
-+      vfxName: "techno_blast_chill"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0612_MOVE_MULTI_ATTACK_DRAGON"
-+  data {
-+    template_id: "COMBAT_V0612_MOVE_MULTI_ATTACK_DRAGON"
-+    combat_move {
-+      uniqueId: 612
-+      type: POKEMON_TYPE_DRAGON
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0613_MOVE_MULTI_ATTACK_DARK"
-+  data {
-+    template_id: "COMBAT_V0613_MOVE_MULTI_ATTACK_DARK"
-+    combat_move {
-+      uniqueId: 613
-+      type: POKEMON_TYPE_DARK
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "COMBAT_V0614_MOVE_MULTI_ATTACK_FAIRY"
-+  data {
-+    template_id: "COMBAT_V0614_MOVE_MULTI_ATTACK_FAIRY"
-+    combat_move {
-+      uniqueId: 614
-+      type: POKEMON_TYPE_FAIRY
-+      power: 75
-+      vfxName: "techno_blast_normal"
-+      energyDelta: -40
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0598_MOVE_MULTI_ATTACK_FIGHTING"
-+  data {
-+    template_id: "V0598_MOVE_MULTI_ATTACK_FIGHTING"
-+    moveSettings {
-+      movementId: 598
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_FIGHTING
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0599_MOVE_MULTI_ATTACK_FLYING"
-+  data {
-+    template_id: "V0599_MOVE_MULTI_ATTACK_FLYING"
-+    moveSettings {
-+      movementId: 599
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_FLYING
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0600_MOVE_MULTI_ATTACK_POISON"
-+  data {
-+    template_id: "V0600_MOVE_MULTI_ATTACK_POISON"
-+    moveSettings {
-+      movementId: 600
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_POISON
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0601_MOVE_MULTI_ATTACK_GROUND"
-+  data {
-+    template_id: "V0601_MOVE_MULTI_ATTACK_GROUND"
-+    moveSettings {
-+      movementId: 601
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_GROUND
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0602_MOVE_MULTI_ATTACK_ROCK"
-+  data {
-+    template_id: "V0602_MOVE_MULTI_ATTACK_ROCK"
-+    moveSettings {
-+      movementId: 602
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_ROCK
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0603_MOVE_MULTI_ATTACK_BUG"
-+  data {
-+    template_id: "V0603_MOVE_MULTI_ATTACK_BUG"
-+    moveSettings {
-+      movementId: 603
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_BUG
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0604_MOVE_MULTI_ATTACK_GHOST"
-+  data {
-+    template_id: "V0604_MOVE_MULTI_ATTACK_GHOST"
-+    moveSettings {
-+      movementId: 604
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_GHOST
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0605_MOVE_MULTI_ATTACK_STEEL"
-+  data {
-+    template_id: "V0605_MOVE_MULTI_ATTACK_STEEL"
-+    moveSettings {
-+      movementId: 605
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_STEEL
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0606_MOVE_MULTI_ATTACK_FIRE"
-+  data {
-+    template_id: "V0606_MOVE_MULTI_ATTACK_FIRE"
-+    moveSettings {
-+      movementId: 606
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_FIRE
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_burn"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0607_MOVE_MULTI_ATTACK_WATER"
-+  data {
-+    template_id: "V0607_MOVE_MULTI_ATTACK_WATER"
-+    moveSettings {
-+      movementId: 607
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_WATER
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_water"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0608_MOVE_MULTI_ATTACK_GRASS"
-+  data {
-+    template_id: "V0608_MOVE_MULTI_ATTACK_GRASS"
-+    moveSettings {
-+      movementId: 608
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_GRASS
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0609_MOVE_MULTI_ATTACK_ELECTRIC"
-+  data {
-+    template_id: "V0609_MOVE_MULTI_ATTACK_ELECTRIC"
-+    moveSettings {
-+      movementId: 609
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_ELECTRIC
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_shock"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0610_MOVE_MULTI_ATTACK_PSYCHIC"
-+  data {
-+    template_id: "V0610_MOVE_MULTI_ATTACK_PSYCHIC"
-+    moveSettings {
-+      movementId: 610
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_PSYCHIC
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0611_MOVE_MULTI_ATTACK_ICE"
-+  data {
-+    template_id: "V0611_MOVE_MULTI_ATTACK_ICE"
-+    moveSettings {
-+      movementId: 611
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_ICE
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_chill"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0612_MOVE_MULTI_ATTACK_DRAGON"
-+  data {
-+    template_id: "V0612_MOVE_MULTI_ATTACK_DRAGON"
-+    moveSettings {
-+      movementId: 612
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_DRAGON
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0613_MOVE_MULTI_ATTACK_DARK"
-+  data {
-+    template_id: "V0613_MOVE_MULTI_ATTACK_DARK"
-+    moveSettings {
-+      movementId: 613
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_DARK
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "V0614_MOVE_MULTI_ATTACK_FAIRY"
-+  data {
-+    template_id: "V0614_MOVE_MULTI_ATTACK_FAIRY"
-+    moveSettings {
-+      movementId: 614
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_FAIRY
-+      power: 125
-+      accuracyChance: 1
-+      vfxName: "techno_blast_normal"
-+      durationMs: 3000
-+      damageWindowStartMs: 1600
-+      damageWindowEndMs: 2000
-+      energyDelta: -33
-+    }
-+  }
-+}
-+template {
-+  template_id: "bundle.summer_splash.1"
-+  data {
-+    template_id: "bundle.summer_splash.1"
+@@ -243989,7 +243969,7 @@
+     iapItemDisplay {
+       sku: "STICKER_FUNAWARI_22_312.3"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 994
++      sortOrder: 998
+     }
+   }
+ }
+@@ -244000,7 +243980,7 @@
+     iapItemDisplay {
+       sku: "STICKER_FUNAWARI_22_312.5"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 993
++      sortOrder: 997
+     }
+   }
+ }
+@@ -244316,7 +244296,7 @@
+     iapItemDisplay {
+       sku: "STICKER_GIFTTHANKYOU.3"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 992
++      sortOrder: 996
+     }
+   }
+ }
+@@ -244327,7 +244307,7 @@
+     iapItemDisplay {
+       sku: "STICKER_GIFTTHANKYOU.5"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 991
++      sortOrder: 995
+     }
+   }
+ }
+@@ -247980,7 +247960,7 @@
+     iapItemDisplay {
+       sku: "STICKER_NAGANO_06_312.3"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 998
++      sortOrder: 994
+     }
+   }
+ }
+@@ -247991,7 +247971,7 @@
+     iapItemDisplay {
+       sku: "STICKER_NAGANO_06_312.5"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 997
++      sortOrder: 993
+     }
+   }
+ }
+@@ -248031,7 +248011,7 @@
+     iapItemDisplay {
+       sku: "STICKER_NAGANO_11.3"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 126
++      sortOrder: 984
+     }
+   }
+ }
+@@ -248042,7 +248022,7 @@
+     iapItemDisplay {
+       sku: "STICKER_NAGANO_11.5"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 125
++      sortOrder: 983
+     }
+   }
+ }
+@@ -248082,7 +248062,7 @@
+     iapItemDisplay {
+       sku: "STICKER_NAGANO_15_312.3"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 996
++      sortOrder: 992
+     }
+   }
+ }
+@@ -248093,7 +248073,7 @@
+     iapItemDisplay {
+       sku: "STICKER_NAGANO_15_312.5"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 995
++      sortOrder: 991
+     }
+   }
+ }
+@@ -248119,7 +248099,7 @@
+     iapItemDisplay {
+       sku: "STICKER_NAGANO_BATH.3"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 128
++      sortOrder: 986
+     }
+   }
+ }
+@@ -248130,7 +248110,7 @@
+     iapItemDisplay {
+       sku: "STICKER_NAGANO_BATH.5"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 127
++      sortOrder: 985
+     }
+   }
+ }
+@@ -248157,7 +248137,7 @@
+     iapItemDisplay {
+       sku: "STICKER_NAGANO_MARILL.3"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 1002
++      sortOrder: 990
+     }
+   }
+ }
+@@ -248168,7 +248148,7 @@
+     iapItemDisplay {
+       sku: "STICKER_NAGANO_MARILL.5"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 1001
++      sortOrder: 989
+     }
+   }
+ }
+@@ -248194,7 +248174,7 @@
+     iapItemDisplay {
+       sku: "STICKER_NAGANO_YADON.3"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 1000
++      sortOrder: 988
+     }
+   }
+ }
+@@ -248205,7 +248185,7 @@
+     iapItemDisplay {
+       sku: "STICKER_NAGANO_YADON.5"
+       category: IAP_CATEGORY_STICKER
+-      sortOrder: 999
++      sortOrder: 987
+     }
+   }
+ }
+@@ -285989,7 +285969,7 @@
+         shadowChargeMove: FRUSTRATION
+       }
+       buddyGroupNumber: 2
+-      buddyWalkedMegaEnergyAward: 15
++      buddyWalkedMegaEnergyAward: 75
+       ibfc {
+       }
+       breadTierGroup: GROUP_2
+@@ -286094,7 +286074,7 @@
+         shadowChargeMove: FRUSTRATION
+       }
+       buddyGroupNumber: 2
+-      buddyWalkedMegaEnergyAward: 15
++      buddyWalkedMegaEnergyAward: 75
+       disableTransferToPokemonHome: true
+       ibfc {
+       }
+@@ -286193,7 +286173,7 @@
+         shadowChargeMove: FRUSTRATION
+       }
+       buddyGroupNumber: 2
+-      buddyWalkedMegaEnergyAward: 15
++      buddyWalkedMegaEnergyAward: 75
+       ibfc {
+       }
+       breadTierGroup: GROUP_2
+@@ -286298,7 +286278,7 @@
+         shadowChargeMove: FRUSTRATION
+       }
+       buddyGroupNumber: 2
+-      buddyWalkedMegaEnergyAward: 15
++      buddyWalkedMegaEnergyAward: 75
+       ibfc {
+       }
+       breadTierGroup: GROUP_2
+@@ -286438,7 +286418,7 @@
+         }
+         specialMove: TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO
+       }
+-      buddyWalkedMegaEnergyAward: 15
++      buddyWalkedMegaEnergyAward: 75
+       ibfc {
+       }
+       breadTierGroup: GROUP_2
+@@ -286557,7 +286537,7 @@
+         }
+         specialMove: TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO
+       }
+-      buddyWalkedMegaEnergyAward: 15
++      buddyWalkedMegaEnergyAward: 75
+       disableTransferToPokemonHome: true
+       ibfc {
+       }
+@@ -286646,7 +286626,7 @@
+       }
+       buddyGroupNumber: 3
+       eliteCinematicMove: SURF
+-      buddyWalkedMegaEnergyAward: 15
++      buddyWalkedMegaEnergyAward: 75
+       ibfc {
+       }
+       breadTierGroup: GROUP_2
+@@ -286765,7 +286745,7 @@
+         }
+         specialMove: TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO
+       }
+-      buddyWalkedMegaEnergyAward: 15
++      buddyWalkedMegaEnergyAward: 75
+       ibfc {
+       }
+       breadTierGroup: GROUP_2
+@@ -314442,7 +314422,7 @@
+       }
+       buddyGroupNumber: 3
+       eliteCinematicMove: SURF
+-      buddyWalkedMegaEnergyAward: 15
++      buddyWalkedMegaEnergyAward: 75
+       ibfc {
+       }
+       breadTierGroup: GROUP_2
+@@ -314538,7 +314518,7 @@
+       }
+       buddyGroupNumber: 3
+       eliteCinematicMove: SURF
+-      buddyWalkedMegaEnergyAward: 15
++      buddyWalkedMegaEnergyAward: 75
+       disableTransferToPokemonHome: true
+       ibfc {
+       }
+@@ -314623,7 +314603,7 @@
+       }
+       buddyGroupNumber: 3
+       eliteCinematicMove: SURF
+-      buddyWalkedMegaEnergyAward: 15
++      buddyWalkedMegaEnergyAward: 75
+       ibfc {
+       }
+       breadTierGroup: GROUP_2
+@@ -314719,7 +314699,7 @@
+       }
+       buddyGroupNumber: 3
+       eliteCinematicMove: SURF
+-      buddyWalkedMegaEnergyAward: 15
++      buddyWalkedMegaEnergyAward: 75
+       ibfc {
+       }
+       breadTierGroup: GROUP_2
+@@ -506496,37 +506476,13 @@
+   }
+ }
+ template {
+-  template_id: "SPATIAL_DISCOVERY_FEATURE_GATE"
++  template_id: "STICKER_NAGANO_08.3"
+   data {
+-    template_id: "SPATIAL_DISCOVERY_FEATURE_GATE"
+-    featureGate {
+-      status: 1
+-      rolloutPercentage: 100
+-      subFeatureGateList {
+-        name: "FORT_DETAILS_SUB_FEATURE_GATE"
+-        status: 1
+-        rolloutPercentage: 100
+-      }
+-      subFeatureGateList {
+-        name: "GET_STATION_INFO_SUB_FEATURE_GATE"
+-        status: 1
+-        rolloutPercentage: 100
+-      }
+-      subFeatureGateList {
+-        name: "GET_ROUTES_SUB_FEATURE_GATE"
+-        status: 1
+-        rolloutPercentage: 100
+-      }
+-      subFeatureGateList {
+-        name: "GET_MAP_OBJECTS_SUB_FEATURE_GATE"
+-        status: 1
+-        rolloutPercentage: 100
+-      }
+-      subFeatureGateList {
+-        name: "GET_MAP_FORTS_SUB_FEATURE_GATE"
+-        status: 1
+-        rolloutPercentage: 100
+-      }
++    template_id: "STICKER_NAGANO_08.3"
 +    iapItemDisplay {
-+      sku: "bundle.summer_splash.1"
-+      category: IAP_CATEGORY_BUNDLE
-+      sortOrder: 1
-+      hidden: true
-+      spriteId: "bundle2.sprite.a"
-+      title: "bundle.summer.splash.box.1_title"
-+      showDiscountTag: true
-+      showStrikethroughPrice: true
-+      totalValue: 190
++      sku: "STICKER_NAGANO_08.3"
++      category: IAP_CATEGORY_STICKER
++      sortOrder: 982
+     }
+   }
+ }
+@@ -516228,7 +516184,84 @@
+     }
+   }
+ }
+-batch_id: 1796368219694
++template {
++  template_id: "STICKER_NAGANO_08.5"
++  data {
++    template_id: "STICKER_NAGANO_08.5"
++    iapItemDisplay {
++      sku: "STICKER_NAGANO_08.5"
++      category: IAP_CATEGORY_STICKER
++      sortOrder: 981
 +    }
 +  }
 +}
 +template {
-+  template_id: "bundle.summer_splash.2"
++  template_id: "STICKER_SECRETSOFTHEJUNGLE_5.3"
 +  data {
-+    template_id: "bundle.summer_splash.2"
++    template_id: "STICKER_SECRETSOFTHEJUNGLE_5.3"
 +    iapItemDisplay {
-+      sku: "bundle.summer_splash.2"
-+      category: IAP_CATEGORY_BUNDLE
-+      sortOrder: 1
-+      hidden: true
-+      spriteId: "bundle2.sprite.b"
-+      title: "bundle.summer.splash.box.2_title"
-+      showDiscountTag: true
-+      showStrikethroughPrice: true
-+      totalValue: 500
++      sku: "STICKER_SECRETSOFTHEJUNGLE_5.3"
++      category: IAP_CATEGORY_STICKER
++      sortOrder: 980
 +    }
 +  }
 +}
 +template {
-+  template_id: "bundle.gmaxinteleon.20261204.1"
++  template_id: "STICKER_SECRETSOFTHEJUNGLE_5.5"
 +  data {
-+    template_id: "bundle.gmaxinteleon.20261204.1"
++    template_id: "STICKER_SECRETSOFTHEJUNGLE_5.5"
 +    iapItemDisplay {
-+      sku: "pgorelease.bundle.gmaxinteleon.20261204.1"
-+      category: IAP_CATEGORY_BUNDLE
-+      sortOrder: 1
-+      spriteId: "bundle3.sprite.d"
-+      title: "ace_box_title"
-+      skuEnableTime: "2026-11-17T00:00:00"
-+      skuDisableTime: "2026-12-05T20:00:00"
-+      skuEnableTimeUtcMs: 1794873600000
-+      skuDisableTimeUtcMs: 1796500800000
-+      showDiscountTag: true
-+      showStrikethroughPrice: true
-+      useEnvironmentPrefix: true
++      sku: "STICKER_SECRETSOFTHEJUNGLE_5.5"
++      category: IAP_CATEGORY_STICKER
++      sortOrder: 979
 +    }
 +  }
 +}
-+batch_id: 1796368219694
++template {
++  template_id: "STICKER_WINTER_2026_1.3"
++  data {
++    template_id: "STICKER_WINTER_2026_1.3"
++    iapItemDisplay {
++      sku: "STICKER_WINTER_2026_1.3"
++      category: IAP_CATEGORY_STICKER
++      sortOrder: 99
++    }
++  }
++}
++template {
++  template_id: "STICKER_WINTER_2026_1.5"
++  data {
++    template_id: "STICKER_WINTER_2026_1.5"
++    iapItemDisplay {
++      sku: "STICKER_WINTER_2026_1.5"
++      category: IAP_CATEGORY_STICKER
++      sortOrder: 98
++    }
++  }
++}
++template {
++  template_id: "STICKER_WINTER_2026_2.3"
++  data {
++    template_id: "STICKER_WINTER_2026_2.3"
++    iapItemDisplay {
++      sku: "STICKER_WINTER_2026_2.3"
++      category: IAP_CATEGORY_STICKER
++      sortOrder: 97
++    }
++  }
++}
++template {
++  template_id: "STICKER_WINTER_2026_2.5"
++  data {
++    template_id: "STICKER_WINTER_2026_2.5"
++    iapItemDisplay {
++      sku: "STICKER_WINTER_2026_2.5"
++      category: IAP_CATEGORY_STICKER
++      sortOrder: 96
++    }
++  }
++}
++batch_id: 1796438739275
  experiment_id: 11
  experiment_id: 21
  experiment_id: 101
-@@ -515648,12 +516265,15 @@
+@@ -516265,14 +516298,13 @@
  experiment_id: 3202
  experiment_id: 3204
  experiment_id: 3216
--experiment_id: 3232
-+experiment_id: 3245
+-experiment_id: 3245
  experiment_id: 3572
  experiment_id: 3573
-+experiment_id: 3574
+ experiment_id: 3574
  experiment_id: 3575
  experiment_id: 3576
-+experiment_id: 3582
- experiment_id: 3586
-+experiment_id: 3885
+ experiment_id: 3582
+-experiment_id: 3586
++experiment_id: 3587
+ experiment_id: 3885
  experiment_id: 4989
  experiment_id: 4998
- experiment_id: 5160
+@@ -516290,7 +516322,11 @@
+ experiment_id: 7019
+ experiment_id: 7028
+ experiment_id: 7050
++experiment_id: 7052
++experiment_id: 7053
++experiment_id: 7054
+ experiment_id: 8853
++experiment_id: 8854
+ experiment_id: 8931
+ experiment_id: 9521
+ experiment_id: 9552
