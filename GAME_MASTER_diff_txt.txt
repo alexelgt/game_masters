@@ -1,2391 +1,3184 @@
---- GAME_MASTER_old.txt	2026-12-06 12:38:15.956167451 +0100
-+++ GAME_MASTER.txt	2026-12-08 11:55:23.304976649 +0100
-@@ -164494,11 +164494,40 @@
+--- GAME_MASTER_old.txt	2026-12-10 19:23:35.782314942 +0100
++++ GAME_MASTER.txt	2026-12-11 19:28:50.993153388 +0100
+@@ -370,6 +370,16 @@
    }
  }
  template {
--  template_id: "GET_FRIEND_DETAILS_PAGINATED_ROLL_BACK"
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_10_FREE"
++  template_id: "AR_PHOTO_EMPTY_GROUND_CAPTURE_FEATURE_GATE_CR"
++  data {
++    template_id: "AR_PHOTO_EMPTY_GROUND_CAPTURE_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "AR_PHOTO_FEATURE_FLAGS"
    data {
--    template_id: "GET_FRIEND_DETAILS_PAGINATED_ROLL_BACK"
--    rollBack {
--      rollbackPercentage: 100
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_10_FREE"
-+    eventPassTierSettings {
-+      rank: 10
-+      track: FREE
-+      minPointsRequired: 900
-+      rewards {
-+        type: PLAYER_ATTRIBUTE
-+        playerAttribute {
-+          key: "live_ops_event_pass_2027_synapse_winter_catch_candy_multiplier_free"
-+          value: "2"
-+          durationMins: 12120
-+        }
-+      }
-+      bonusSettings {
-+        eventName: "catch_candy_double"
-+        bonusBoxes {
-+          text: "catch_candy_double"
-+          iconType: CANDY_GENERAL
-+        }
-+      }
-+      activeBonusDisplaySettings {
-+        eventName: "go_pass_cumulative_bonuses_header"
-+        bonusBoxes {
-+          text: "catch_candy_double"
-+          iconType: CANDY_GENERAL
-+        }
-+        bonusBoxes {
-+          text: "live_ops_event_pass_2027_synapse_winter_home_transfer_energy"
-+          iconType: TIMER
-+        }
-+      }
-+      isMilestoneRank: true
-     }
-   }
- }
-@@ -165898,6 +165927,7 @@
-       }
-       timePeriodCounters {
-         playerActivity {
-+          limit: 500
-         }
-       }
-       hideItemInInventory: true
-@@ -202682,7 +202712,7 @@
-       minPlayersToBoot: 2
-       bootCutoffMs: 15000
-       bootSoloMs: 30000
--      obRaidClientSettingsNumber1: 1
-+      obRaidClientSettingsNumber1: 2
-       obRaidClientSettingsNumber29: 1
-       pokemonMusicOverrides {
-         pokemon: ZACIAN
-@@ -239802,12 +239832,66 @@
+     template_id: "AR_PHOTO_FEATURE_FLAGS"
+@@ -872,6 +882,16 @@
    }
  }
  template {
--  template_id: "STAMP_RALLY_TIME_TRAVEL_CLIENT_FEATURE_GATE"
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT"
++  template_id: "AUTOMATIC_DEVICE_SAFE_ZONE_FEATURE_GATE_CR"
++  data {
++    template_id: "AUTOMATIC_DEVICE_SAFE_ZONE_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "AVATAR_FEATURE_FLAGS"
    data {
--    template_id: "STAMP_RALLY_TIME_TRAVEL_CLIENT_FEATURE_GATE"
--    featureGate {
--      status: 293813
--      rolloutPercentage: 100
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT"
-+    eventPassSettings {
-+      prefix: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT"
-+      pointsItemId: ITEM_EVENT_PASS_POINT_LIVE_OPS_02
-+      trackConditions {
-+        track: FREE
-+        trackTitleKey: "season_pass_base_track_title_horizons_fall_2026"
-+      }
-+      trackConditions {
-+        track: PREMIUM
-+        badge: BADGE_EVENT_0263
-+        trackTitleKey: "season_pass_premium_track_title_horizons_fall_2026"
-+      }
-+      expirationTime: "2026-12-14T20:00:00"
-+      maxTierLevel: 60
-+      additionalBonusTiersLevel: 31
-+      eventPassDisplaySettings {
-+        bonusBoxes {
-+          text: "quest_catch_pokemon_singular"
-+          iconType: SPAWN_UNKNOWN
-+          quantity: 5
-+        }
-+        bonusBoxes {
-+          text: "quest_hatch_egg_singular"
-+          iconType: EGG
-+          quantity: 40
-+        }
-+        bonusBoxes {
-+          text: "quest_win_raid_singular"
-+          iconType: RAID
-+          quantity: 100
-+        }
-+        eventPassTrackUpgradeDescriptions {
-+          passTrackUpgradeHeaderDescription: "live_ops_event_pass_2027_synapse_winter_track_unlock_description"
-+          eventPassTrackToUpgradeTo: PREMIUM
-+          trackUnlockSkuId: "pgorelease.december2_2026_deluxe_event_pass_track_unlock"
-+          trackUnlockPlusPointsSkuId: "pgorelease.december2_2026_deluxe_event_pass_track_unlock_plus_points"
-+          eventDurationKey: "live_ops_event_pass_2027_synapse_winter_event_duration"
-+          upgradeDescriptionKey: "live_ops_event_pass_2027_synapse_winter_upgrade_description"
-+          ranksToHighlightRewards: 8
-+          ranksToHighlightRewards: 21
-+          ranksToHighlightRewards: 30
-+          detailsLinkKey: "live_ops_event_pass_2027_synapse_winter_details_link"
-+          trackUnlockImageUrl: "https://storage.googleapis.com/prod-public-images/ic_eventpass_deluxe.png"
-+          trackUnlockPlusPointsImageUrl: "https://storage.googleapis.com/prod-public-images/ic_eventpass_deluxe_plus.png"
-+        }
-+        eventPassTitleKey: "season_pass_base_track_title_horizons_fall_2026"
-+        headerIconUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ff1297c70_PGO_S25_Logo_512x512.png"
-+        premiumRewardBannerTop: "event_pass_premium_reward_banner_top_text"
-+        premiumRewardBannerMiddle: "item_move_reroll_elite_special_attack_name"
-+        premiumRewardBannerBottom: "event_pass_premium_reward_banner_bottom_text_bugoutbuddies2026"
-+        premiumRewardBannerImageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ff1297c70_PGO_S25_Logo_512x512.png"
-+        premiumRewardsDescription: "season_pass_premium_rewards_desc_monthly_no_disclaimer"
-+        todayViewSection: SEASONAL_EVENT_PASS_SECTION
-+        sectionDisplayPriority: 50
-+        15: "pokemon_champions_2026_event_title"
-+      }
-+      gracePeriodEndTime: "2026-12-16T20:00:00"
-     }
+     template_id: "AVATAR_FEATURE_FLAGS"
+@@ -33934,6 +33954,16 @@
    }
  }
-@@ -285969,7 +286053,7 @@
-         shadowChargeMove: FRUSTRATION
-       }
-       buddyGroupNumber: 2
--      buddyWalkedMegaEnergyAward: 75
-+      buddyWalkedMegaEnergyAward: 15
-       ibfc {
-       }
-       breadTierGroup: GROUP_2
-@@ -286074,7 +286158,7 @@
-         shadowChargeMove: FRUSTRATION
-       }
-       buddyGroupNumber: 2
--      buddyWalkedMegaEnergyAward: 75
-+      buddyWalkedMegaEnergyAward: 15
-       disableTransferToPokemonHome: true
-       ibfc {
-       }
-@@ -286173,7 +286257,7 @@
-         shadowChargeMove: FRUSTRATION
-       }
-       buddyGroupNumber: 2
--      buddyWalkedMegaEnergyAward: 75
-+      buddyWalkedMegaEnergyAward: 15
-       ibfc {
-       }
-       breadTierGroup: GROUP_2
-@@ -286278,7 +286362,7 @@
-         shadowChargeMove: FRUSTRATION
-       }
-       buddyGroupNumber: 2
--      buddyWalkedMegaEnergyAward: 75
-+      buddyWalkedMegaEnergyAward: 15
-       ibfc {
-       }
-       breadTierGroup: GROUP_2
-@@ -286418,7 +286502,7 @@
-         }
-         specialMove: TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO
-       }
--      buddyWalkedMegaEnergyAward: 75
-+      buddyWalkedMegaEnergyAward: 15
-       ibfc {
-       }
-       breadTierGroup: GROUP_2
-@@ -286537,7 +286621,7 @@
-         }
-         specialMove: TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO
-       }
--      buddyWalkedMegaEnergyAward: 75
-+      buddyWalkedMegaEnergyAward: 15
-       disableTransferToPokemonHome: true
-       ibfc {
-       }
-@@ -286626,7 +286710,7 @@
-       }
-       buddyGroupNumber: 3
-       eliteCinematicMove: SURF
--      buddyWalkedMegaEnergyAward: 75
-+      buddyWalkedMegaEnergyAward: 15
-       ibfc {
-       }
-       breadTierGroup: GROUP_2
-@@ -286745,7 +286829,7 @@
-         }
-         specialMove: TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO
-       }
--      buddyWalkedMegaEnergyAward: 75
-+      buddyWalkedMegaEnergyAward: 15
-       ibfc {
-       }
-       breadTierGroup: GROUP_2
-@@ -314422,7 +314506,7 @@
-       }
-       buddyGroupNumber: 3
-       eliteCinematicMove: SURF
--      buddyWalkedMegaEnergyAward: 75
-+      buddyWalkedMegaEnergyAward: 15
-       ibfc {
-       }
-       breadTierGroup: GROUP_2
-@@ -314518,7 +314602,7 @@
-       }
-       buddyGroupNumber: 3
-       eliteCinematicMove: SURF
--      buddyWalkedMegaEnergyAward: 75
-+      buddyWalkedMegaEnergyAward: 15
-       disableTransferToPokemonHome: true
-       ibfc {
-       }
-@@ -314603,7 +314687,7 @@
-       }
-       buddyGroupNumber: 3
-       eliteCinematicMove: SURF
--      buddyWalkedMegaEnergyAward: 75
-+      buddyWalkedMegaEnergyAward: 15
-       ibfc {
-       }
-       breadTierGroup: GROUP_2
-@@ -314699,7 +314783,7 @@
-       }
-       buddyGroupNumber: 3
-       eliteCinematicMove: SURF
--      buddyWalkedMegaEnergyAward: 75
-+      buddyWalkedMegaEnergyAward: 15
-       ibfc {
-       }
-       breadTierGroup: GROUP_2
-@@ -516241,7 +516325,2099 @@
-     }
+ template {
++  template_id: "BABY_BUDDY_CARRY_POSE_FEATURE_GATE_CR"
++  data {
++    template_id: "BABY_BUDDY_CARRY_POSE_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "BACKFILL_AWARDS_LEVEL_10"
+   data {
+     template_id: "BACKFILL_AWARDS_LEVEL_10"
+@@ -84702,6 +84732,16 @@
    }
  }
--batch_id: 1796438739275
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_10_PREMIUM"
+ template {
++  template_id: "COMBAT_RANK_BADGE_CURRENT_SEASON_CHECK_FEATURE_GATE_CR"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_10_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 10
-+      track: PREMIUM
++    template_id: "COMBAT_RANK_BADGE_CURRENT_SEASON_CHECK_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_11_FREE"
+   template_id: "COMBAT_SETTINGS"
+   data {
+     template_id: "COMBAT_SETTINGS"
+@@ -90069,6 +90109,16 @@
+   }
+ }
+ template {
++  template_id: "COMBAT_VNEXT_HIDE_CHARGE_MOVE_ICONS_ON_FORM_CHANGE_FEATURE_GATE_CR"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_11_FREE"
-+    eventPassTierSettings {
-+      rank: 11
-+      track: FREE
-+      minPointsRequired: 1000
-+      rewards {
-+        type: CANDY
-+        candy {
-+          pokemonId: BAGON
-+          amount: 15
-+        }
-+      }
++    template_id: "COMBAT_VNEXT_HIDE_CHARGE_MOVE_ICONS_ON_FORM_CHANGE_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_11_PREMIUM"
+   template_id: "COMBAT_VNEXT_INITIALIZE_BD_LAST_FEATURE_GATE"
+   data {
+     template_id: "COMBAT_VNEXT_INITIALIZE_BD_LAST_FEATURE_GATE"
+@@ -90099,6 +90149,16 @@
+   }
+ }
+ template {
++  template_id: "COMBAT_VNEXT_PRESERVE_PENDING_ACTIONS_ON_FORCE_SWAP_FEATURE_GATE_CR"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_11_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 11
-+      track: PREMIUM
-+      rewards {
-+        type: POKEMON_ENCOUNTER
-+        pokemonEncounter {
-+          pokemonId: BAGON
-+          pokemonDisplay {
-+            form: BAGON_NORMAL
++    template_id: "COMBAT_VNEXT_PRESERVE_PENDING_ACTIONS_ON_FORCE_SWAP_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "COMBAT_VNEXT_REACT_TO_SHIELD_ACTION_RESPONSE_FEATURE_GATE_CR"
+   data {
+     template_id: "COMBAT_VNEXT_REACT_TO_SHIELD_ACTION_RESPONSE_FEATURE_GATE_CR"
+@@ -90119,6 +90179,16 @@
+   }
+ }
+ template {
++  template_id: "COMBAT_VNEXT_RELOAD_NAMEPLATE_ON_CP_CHANGE_FEATURE_GATE_CR"
++  data {
++    template_id: "COMBAT_VNEXT_RELOAD_NAMEPLATE_ON_CP_CHANGE_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "COMBAT_VNEXT_SHOW_MINIOR_IBFC_TOASTS_FEATURE_GATE"
+   data {
+     template_id: "COMBAT_VNEXT_SHOW_MINIOR_IBFC_TOASTS_FEATURE_GATE"
+@@ -90169,6 +90239,16 @@
+   }
+ }
+ template {
++  template_id: "COMPASS_CLICKABLE_FIX_FEATURE_GATE_CR"
++  data {
++    template_id: "COMPASS_CLICKABLE_FIX_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "COMPASS_SORTING_ORDER_FIX_FEATURE_GATE"
+   data {
+     template_id: "COMPASS_SORTING_ORDER_FIX_FEATURE_GATE"
+@@ -90575,6 +90655,16 @@
+   }
+ }
+ template {
++  template_id: "EGAD_STORAGE_UPGRADE_CHECKMARK_FEATURE_GATE_CR"
++  data {
++    template_id: "EGAD_STORAGE_UPGRADE_CHECKMARK_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "EGG_HATCH_IMPROVEMENTS_SETTINGS"
+   data {
+     template_id: "EGG_HATCH_IMPROVEMENTS_SETTINGS"
+@@ -90596,6 +90686,16 @@
+   }
+ }
+ template {
++  template_id: "ENABLE_NEARBY_POKEMON_SNAPSHOT_REQUEST_FEATURE_GATE"
++  data {
++    template_id: "ENABLE_NEARBY_POKEMON_SNAPSHOT_REQUEST_FEATURE_GATE"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "ENABLE_PVP_CHALLENGE_SPANNER_FEATURE_GATE"
+   data {
+     template_id: "ENABLE_PVP_CHALLENGE_SPANNER_FEATURE_GATE"
+@@ -97454,2091 +97554,6 @@
+   }
+ }
+ template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE"
+-    eventPassSettings {
+-      prefix: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE"
+-      pointsItemId: ITEM_EVENT_PASS_POINT_LIVE_OPS_01
+-      trackConditions {
+-        track: FREE
+-        trackTitleKey: "live_ops_event_pass_2026_tropical_paradise_base_track_title"
+-      }
+-      trackConditions {
+-        track: PREMIUM
+-        badge: BADGE_EVENT_0262
+-        trackTitleKey: "live_ops_event_pass_2026_tropical_paradise_deluxe_track_title"
+-      }
+-      expirationTime: "2026-12-07T20:00:00"
+-      maxTierLevel: 60
+-      additionalBonusTiersLevel: 31
+-      eventPassDisplaySettings {
+-        bonusBoxes {
+-          text: "quest_catch_pokemon_singular"
+-          iconType: SPAWN_UNKNOWN
+-          quantity: 5
+-        }
+-        bonusBoxes {
+-          text: "quest_hatch_egg_singular"
+-          iconType: EGG
+-          quantity: 40
+-        }
+-        bonusBoxes {
+-          text: "quest_win_raid_singular"
+-          iconType: RAID
+-          quantity: 100
+-        }
+-        eventPassTrackUpgradeDescriptions {
+-          passTrackUpgradeHeaderDescription: "live_ops_event_pass_2026_tropical_paradise_track_unlock_description"
+-          eventPassTrackToUpgradeTo: PREMIUM
+-          trackUnlockSkuId: "pgorelease.december1_2026_deluxe_event_pass_track_unlock"
+-          trackUnlockPlusPointsSkuId: "pgorelease.december1_2026_deluxe_event_pass_track_unlock_plus_points"
+-          eventDurationKey: "live_ops_event_pass_2026_tropical_paradise_event_duration"
+-          upgradeDescriptionKey: "live_ops_event_pass_2026_tropical_paradise_upgrade_description"
+-          ranksToHighlightRewards: 4
+-          ranksToHighlightRewards: 13
+-          ranksToHighlightRewards: 24
+-          detailsLinkKey: "live_ops_event_pass_2026_tropical_paradise_details_link"
+-          trackUnlockImageUrl: "https://storage.googleapis.com/prod-public-images/ic_eventpass_deluxe.png"
+-          trackUnlockPlusPointsImageUrl: "https://storage.googleapis.com/prod-public-images/ic_eventpass_deluxe_plus.png"
+-        }
+-        eventPassTitleKey: "live_ops_event_pass_2026_tropical_paradise_base_track_title"
+-        headerIconUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ff1297c70_PGO_S25_Logo_512x512.png"
+-        premiumRewardBannerTop: "event_pass_premium_reward_banner_top_text"
+-        premiumRewardBannerMiddle: "pokemon_name_0771"
+-        premiumRewardBannerBottom: "event_pass_premium_reward_banner_bottom_text_bugoutbuddies2026"
+-        premiumRewardBannerImageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ff1297c70_PGO_S25_Logo_512x512.png"
+-        premiumRewardsDescription: "season_pass_premium_rewards_desc_monthly_no_disclaimer"
+-        todayViewSection: SEASONAL_EVENT_PASS_SECTION
+-        sectionDisplayPriority: 50
+-        15: "tropical_paradise_2026_event_title"
+-      }
+-      gracePeriodEndTime: "2026-12-09T20:00:00"
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_10_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_10_FREE"
+-    eventPassTierSettings {
+-      rank: 10
+-      track: FREE
+-      minPointsRequired: 900
+-      rewards {
+-        type: PLAYER_ATTRIBUTE
+-        playerAttribute {
+-          key: "live_ops_event_pass_2026_tropical_paradise_rank_01_free"
+-          value: "unlocked"
+-          durationMins: 12120
+-        }
+-      }
+-      bonusSettings {
+-        eventName: "season_pass_milestone_bonus_title_01"
+-        bonusBoxes {
+-          text: "raid_xp_double"
+-          iconType: RAID
+-        }
+-      }
+-      activeBonusDisplaySettings {
+-        eventName: "active_bonuses_label"
+-        bonusBoxes {
+-          text: "raid_xp_double"
+-          iconType: RAID
+-        }
+-      }
+-      isMilestoneRank: true
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_10_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_10_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 10
+-      track: PREMIUM
+-      bonusSettings {
+-        eventName: "season_pass_milestone_bonus_title_01"
+-        bonusBoxes {
+-          text: "raid_xp_double"
+-          iconType: RAID
+-        }
+-      }
+-      activeBonusDisplaySettings {
+-        eventName: "active_bonuses_label"
+-        bonusBoxes {
+-          text: "raid_xp_double"
+-          iconType: RAID
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_11_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_11_FREE"
+-    eventPassTierSettings {
+-      rank: 11
+-      track: FREE
+-      minPointsRequired: 1000
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: LOTAD
+-          pokemonDisplay {
+-            form: LOTAD_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_11_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_11_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 11
+-      track: PREMIUM
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: LOMBRE
+-          pokemonDisplay {
+-            form: LOMBRE_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_12_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_12_FREE"
+-    eventPassTierSettings {
+-      rank: 12
+-      track: FREE
+-      minPointsRequired: 1100
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_ULTRA_BALL
+-          amount: 10
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_12_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_12_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 12
+-      track: PREMIUM
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_ULTRA_BALL
+-          amount: 20
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_13_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_13_FREE"
+-    eventPassTierSettings {
+-      rank: 13
+-      track: FREE
+-      minPointsRequired: 1200
+-      rewards {
+-        type: MEGA_RESOURCE
+-        megaResource {
+-          pokemonId: SLOWBRO
+-          amount: 150
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_13_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_13_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 13
+-      track: PREMIUM
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_INCENSE_ORDINARY
+-          amount: 2
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_14_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_14_FREE"
+-    eventPassTierSettings {
+-      rank: 14
+-      track: FREE
+-      minPointsRequired: 1300
+-      rewards {
+-        type: STARDUST
+-        stardust: 2500
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_14_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_14_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 14
+-      track: PREMIUM
+-      rewards {
+-        type: MEGA_RESOURCE
+-        megaResource {
+-          pokemonId: SLOWBRO
+-          amount: 500
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_15_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_15_FREE"
+-    eventPassTierSettings {
+-      rank: 15
+-      track: FREE
+-      minPointsRequired: 1400
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: FRILLISH
+-          pokemonDisplay {
+-            form: FRILLISH_FEMALE
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_15_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_15_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 15
+-      track: PREMIUM
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: FRILLISH
+-          pokemonDisplay {
+-            form: FRILLISH_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_16_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_16_FREE"
+-    eventPassTierSettings {
+-      rank: 16
+-      track: FREE
+-      minPointsRequired: 1500
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_RARE_CANDY
+-          amount: 2
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_16_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_16_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 16
+-      track: PREMIUM
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_XL_RARE_CANDY
+-          amount: 1
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_17_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_17_FREE"
+-    eventPassTierSettings {
+-      rank: 17
+-      track: FREE
+-      minPointsRequired: 1600
+-      rewards {
+-        type: EXPERIENCE
+-        exp: 2500
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_17_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_17_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 17
+-      track: PREMIUM
+-      rewards {
+-        type: EXPERIENCE
+-        exp: 5000
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_18_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_18_FREE"
+-    eventPassTierSettings {
+-      rank: 18
+-      track: FREE
+-      minPointsRequired: 1700
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_ULTRA_BALL
+-          amount: 10
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_18_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_18_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 18
+-      track: PREMIUM
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_ULTRA_BALL
+-          amount: 20
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_19_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_19_FREE"
+-    eventPassTierSettings {
+-      rank: 19
+-      track: FREE
+-      minPointsRequired: 1800
+-      rewards {
+-        type: CANDY
+-        candy {
+-          pokemonId: PYUKUMUKU
+-          amount: 10
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_19_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_19_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 19
+-      track: PREMIUM
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: PYUKUMUKU
+-          pokemonDisplay {
+-            form: PYUKUMUKU_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_1_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_1_FREE"
+-    eventPassTierSettings {
+-      rank: 1
+-      track: FREE
+-      rewards {
+-        type: EXPERIENCE
+-        exp: 5000
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_1_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_1_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 1
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 5000
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_20_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_20_FREE"
+-    eventPassTierSettings {
+-      rank: 20
+-      track: FREE
+-      minPointsRequired: 1900
+-      rewards {
+-        type: PLAYER_ATTRIBUTE
+-        playerAttribute {
+-          key: "live_ops_event_pass_2026_tropical_paradise_rank_02_free"
+-          value: "unlocked"
+-          durationMins: 12120
+-        }
+-      }
+-      bonusSettings {
+-        eventName: "season_pass_milestone_bonus_title_02"
+-        bonusBoxes {
+-          text: "live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five"
+-          iconType: BUDDY
+-        }
+-      }
+-      activeBonusDisplaySettings {
+-        eventName: "active_bonuses_label"
+-        bonusBoxes {
+-          text: "live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five"
+-          iconType: BUDDY
+-        }
+-        bonusBoxes {
+-          text: "raid_xp_double"
+-          iconType: RAID
+-        }
+-      }
+-      isMilestoneRank: true
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_20_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_20_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 20
+-      track: PREMIUM
+-      bonusSettings {
+-        eventName: "season_pass_milestone_bonus_title_02"
+-        bonusBoxes {
+-          text: "live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five"
+-          iconType: BUDDY
+-        }
+-      }
+-      activeBonusDisplaySettings {
+-        eventName: "active_bonuses_label"
+-        bonusBoxes {
+-          text: "live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five"
+-          iconType: BUDDY
+-        }
+-        bonusBoxes {
+-          text: "raid_xp_double"
+-          iconType: RAID
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_21_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_21_FREE"
+-    eventPassTierSettings {
+-      rank: 21
+-      track: FREE
+-      minPointsRequired: 2000
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: CHERUBI
+-          pokemonDisplay {
+-            form: CHERUBI_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_21_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_21_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 21
+-      track: PREMIUM
+-      rewards {
+-        type: XL_CANDY
+-        xlCandy {
+-          pokemonId: CHERUBI
+-          amount: 5
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_22_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_22_FREE"
+-    eventPassTierSettings {
+-      rank: 22
+-      track: FREE
+-      minPointsRequired: 2100
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: SLOWBRO
+-          pokemonDisplay {
+-            form: SLOWBRO_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_22_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_22_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 22
+-      track: PREMIUM
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: SLOWKING
+-          pokemonDisplay {
+-            form: SLOWKING_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_23_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_23_FREE"
+-    eventPassTierSettings {
+-      rank: 23
+-      track: FREE
+-      minPointsRequired: 2200
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_LUCKY_EGG
+-          amount: 1
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_23_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_23_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 23
+-      track: PREMIUM
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_INCENSE_ORDINARY
+-          amount: 2
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_24_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_24_FREE"
+-    eventPassTierSettings {
+-      rank: 24
+-      track: FREE
+-      minPointsRequired: 2300
+-      rewards {
+-        type: STARDUST
+-        stardust: 5000
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_24_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_24_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 24
+-      track: PREMIUM
+-      rewards {
+-        type: MEGA_RESOURCE
+-        megaResource {
+-          pokemonId: SLOWBRO
+-          amount: 1000
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_25_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_25_FREE"
+-    eventPassTierSettings {
+-      rank: 25
+-      track: FREE
+-      minPointsRequired: 2400
+-      rewards {
+-        type: CANDY
+-        candy {
+-          pokemonId: SANDYGAST
+-          amount: 5
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_25_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_25_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 25
+-      track: PREMIUM
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: SANDYGAST
+-          pokemonDisplay {
+-            form: SANDYGAST_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_26_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_26_FREE"
+-    eventPassTierSettings {
+-      rank: 26
+-      track: FREE
+-      minPointsRequired: 2500
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_RARE_CANDY
+-          amount: 2
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_26_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_26_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 26
+-      track: PREMIUM
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_XL_RARE_CANDY
+-          amount: 1
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_27_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_27_FREE"
+-    eventPassTierSettings {
+-      rank: 27
+-      track: FREE
+-      minPointsRequired: 2600
+-      rewards {
+-        type: EXPERIENCE
+-        exp: 5000
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_27_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_27_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 27
+-      track: PREMIUM
+-      rewards {
+-        type: EXPERIENCE
+-        exp: 7500
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_28_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_28_FREE"
+-    eventPassTierSettings {
+-      rank: 28
+-      track: FREE
+-      minPointsRequired: 2700
+-      rewards {
+-        type: CANDY
+-        candy {
+-          pokemonId: LAPRAS
+-          amount: 10
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_28_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_28_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 28
+-      track: PREMIUM
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: LAPRAS
+-          pokemonDisplay {
+-            form: LAPRAS_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_29_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_29_FREE"
+-    eventPassTierSettings {
+-      rank: 29
+-      track: FREE
+-      minPointsRequired: 2800
+-      rewards {
+-        type: CANDY
+-        candy {
+-          pokemonId: SNORLAX
+-          amount: 10
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_29_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_29_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 29
+-      track: PREMIUM
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: SNORLAX
+-          pokemonDisplay {
+-            form: SNORLAX_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_2_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_2_FREE"
+-    eventPassTierSettings {
+-      rank: 2
+-      track: FREE
+-      minPointsRequired: 100
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_POKE_BALL
+-          amount: 10
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_2_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_2_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 2
+-      track: PREMIUM
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_POKE_BALL
+-          amount: 30
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_30_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_30_FREE"
+-    eventPassTierSettings {
+-      rank: 30
+-      track: FREE
+-      minPointsRequired: 2900
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: PYUKUMUKU
+-          pokemonDisplay {
+-            form: PYUKUMUKU_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_30_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_30_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 30
+-      track: PREMIUM
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: PYUKUMUKU
+-          pokemonDisplay {
+-            form: PYUKUMUKU_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_31_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_31_FREE"
+-    eventPassTierSettings {
+-      rank: 31
+-      track: FREE
+-      minPointsRequired: 3000
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_31_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_31_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 31
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_32_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_32_FREE"
+-    eventPassTierSettings {
+-      rank: 32
+-      track: FREE
+-      minPointsRequired: 3100
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_32_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_32_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 32
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_33_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_33_FREE"
+-    eventPassTierSettings {
+-      rank: 33
+-      track: FREE
+-      minPointsRequired: 3200
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_33_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_33_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 33
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_34_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_34_FREE"
+-    eventPassTierSettings {
+-      rank: 34
+-      track: FREE
+-      minPointsRequired: 3300
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_34_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_34_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 34
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_35_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_35_FREE"
+-    eventPassTierSettings {
+-      rank: 35
+-      track: FREE
+-      minPointsRequired: 3400
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_35_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_35_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 35
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_36_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_36_FREE"
+-    eventPassTierSettings {
+-      rank: 36
+-      track: FREE
+-      minPointsRequired: 3500
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_36_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_36_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 36
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_37_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_37_FREE"
+-    eventPassTierSettings {
+-      rank: 37
+-      track: FREE
+-      minPointsRequired: 3600
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_37_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_37_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 37
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_38_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_38_FREE"
+-    eventPassTierSettings {
+-      rank: 38
+-      track: FREE
+-      minPointsRequired: 3700
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_38_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_38_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 38
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_39_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_39_FREE"
+-    eventPassTierSettings {
+-      rank: 39
+-      track: FREE
+-      minPointsRequired: 3800
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_39_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_39_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 39
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_3_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_3_FREE"
+-    eventPassTierSettings {
+-      rank: 3
+-      track: FREE
+-      minPointsRequired: 200
+-      rewards {
+-        type: MEGA_RESOURCE
+-        megaResource {
+-          pokemonId: SLOWBRO
+-          amount: 150
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_3_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_3_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 3
+-      track: PREMIUM
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_INCENSE_ORDINARY
+-          amount: 2
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_40_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_40_FREE"
+-    eventPassTierSettings {
+-      rank: 40
+-      track: FREE
+-      minPointsRequired: 3900
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_40_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_40_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 40
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_41_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_41_FREE"
+-    eventPassTierSettings {
+-      rank: 41
+-      track: FREE
+-      minPointsRequired: 4000
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_41_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_41_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 41
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_42_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_42_FREE"
+-    eventPassTierSettings {
+-      rank: 42
+-      track: FREE
+-      minPointsRequired: 4100
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_42_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_42_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 42
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_43_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_43_FREE"
+-    eventPassTierSettings {
+-      rank: 43
+-      track: FREE
+-      minPointsRequired: 4200
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_43_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_43_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 43
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_44_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_44_FREE"
+-    eventPassTierSettings {
+-      rank: 44
+-      track: FREE
+-      minPointsRequired: 4300
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_44_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_44_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 44
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_45_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_45_FREE"
+-    eventPassTierSettings {
+-      rank: 45
+-      track: FREE
+-      minPointsRequired: 4400
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_45_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_45_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 45
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_46_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_46_FREE"
+-    eventPassTierSettings {
+-      rank: 46
+-      track: FREE
+-      minPointsRequired: 4500
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_46_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_46_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 46
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_47_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_47_FREE"
+-    eventPassTierSettings {
+-      rank: 47
+-      track: FREE
+-      minPointsRequired: 4600
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_47_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_47_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 47
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_48_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_48_FREE"
+-    eventPassTierSettings {
+-      rank: 48
+-      track: FREE
+-      minPointsRequired: 4700
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_48_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_48_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 48
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_49_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_49_FREE"
+-    eventPassTierSettings {
+-      rank: 49
+-      track: FREE
+-      minPointsRequired: 4800
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_49_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_49_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 49
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_4_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_4_FREE"
+-    eventPassTierSettings {
+-      rank: 4
+-      track: FREE
+-      minPointsRequired: 300
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: SLAKOTH
+-          pokemonDisplay {
+-            form: SLAKOTH_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_4_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_4_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 4
+-      track: PREMIUM
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_PAID_RAID_TICKET
+-          amount: 3
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_50_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_50_FREE"
+-    eventPassTierSettings {
+-      rank: 50
+-      track: FREE
+-      minPointsRequired: 4900
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_50_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_50_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 50
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_51_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_51_FREE"
+-    eventPassTierSettings {
+-      rank: 51
+-      track: FREE
+-      minPointsRequired: 5000
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_51_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_51_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 51
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_52_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_52_FREE"
+-    eventPassTierSettings {
+-      rank: 52
+-      track: FREE
+-      minPointsRequired: 5100
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_52_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_52_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 52
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_53_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_53_FREE"
+-    eventPassTierSettings {
+-      rank: 53
+-      track: FREE
+-      minPointsRequired: 5200
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_53_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_53_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 53
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_54_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_54_FREE"
+-    eventPassTierSettings {
+-      rank: 54
+-      track: FREE
+-      minPointsRequired: 5300
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_54_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_54_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 54
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_55_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_55_FREE"
+-    eventPassTierSettings {
+-      rank: 55
+-      track: FREE
+-      minPointsRequired: 5400
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_55_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_55_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 55
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_56_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_56_FREE"
+-    eventPassTierSettings {
+-      rank: 56
+-      track: FREE
+-      minPointsRequired: 5500
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_56_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_56_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 56
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_57_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_57_FREE"
+-    eventPassTierSettings {
+-      rank: 57
+-      track: FREE
+-      minPointsRequired: 5600
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_57_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_57_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 57
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_58_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_58_FREE"
+-    eventPassTierSettings {
+-      rank: 58
+-      track: FREE
+-      minPointsRequired: 5700
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_58_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_58_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 58
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_59_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_59_FREE"
+-    eventPassTierSettings {
+-      rank: 59
+-      track: FREE
+-      minPointsRequired: 5800
+-      rewards {
+-        type: STARDUST
+-        stardust: 50
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_59_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_59_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 59
+-      track: PREMIUM
+-      rewards {
+-        type: STARDUST
+-        stardust: 100
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_5_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_5_FREE"
+-    eventPassTierSettings {
+-      rank: 5
+-      track: FREE
+-      minPointsRequired: 400
+-      rewards {
+-        type: CANDY
+-        candy {
+-          pokemonId: SLOWPOKE
+-          amount: 10
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_5_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_5_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 5
+-      track: PREMIUM
+-      rewards {
+-        type: CANDY
+-        candy {
+-          pokemonId: SLOWPOKE
+-          amount: 25
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_60_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_60_FREE"
+-    eventPassTierSettings {
+-      rank: 60
+-      track: FREE
+-      minPointsRequired: 5900
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: PYUKUMUKU
+-          pokemonDisplay {
+-            form: PYUKUMUKU_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_60_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_60_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 60
+-      track: PREMIUM
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: PYUKUMUKU
+-          pokemonDisplay {
+-            form: PYUKUMUKU_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_6_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_6_FREE"
+-    eventPassTierSettings {
+-      rank: 6
+-      track: FREE
+-      minPointsRequired: 500
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_GREAT_BALL
+-          amount: 10
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_6_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_6_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 6
+-      track: PREMIUM
+-      rewards {
+-        type: ITEM
+-        item {
+-          item: ITEM_GREAT_BALL
+-          amount: 20
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_7_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_7_FREE"
+-    eventPassTierSettings {
+-      rank: 7
+-      track: FREE
+-      minPointsRequired: 600
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: ROWLET
+-          pokemonDisplay {
+-            form: ROWLET_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_7_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_7_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 7
+-      track: PREMIUM
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: SHELLDER
+-          pokemonDisplay {
+-            form: SHELLDER_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_8_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_8_FREE"
+-    eventPassTierSettings {
+-      rank: 8
+-      track: FREE
+-      minPointsRequired: 700
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: LITTEN
+-          pokemonDisplay {
+-            form: LITTEN_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_8_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_8_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 8
+-      track: PREMIUM
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: STARYU
+-          pokemonDisplay {
+-            form: STARYU_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_9_FREE"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_9_FREE"
+-    eventPassTierSettings {
+-      rank: 9
+-      track: FREE
+-      minPointsRequired: 800
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: POPPLIO
+-          pokemonDisplay {
+-            form: POPPLIO_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+-  template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_9_PREMIUM"
+-  data {
+-    template_id: "EVENT_PASS_LIVE_OPS_2026_TROPICAL_PARADISE_9_PREMIUM"
+-    eventPassTierSettings {
+-      rank: 9
+-      track: PREMIUM
+-      rewards {
+-        type: POKEMON_ENCOUNTER
+-        pokemonEncounter {
+-          pokemonId: SHELLDER
+-          pokemonDisplay {
+-            form: SHELLDER_NORMAL
+-          }
+-          isFeaturedPokemon: true
+-        }
+-      }
+-    }
+-  }
+-}
+-template {
+   template_id: "EVENT_PASS_MISSING_TIER_PROTECTION_FEATURE_GATE_SR"
+   data {
+     template_id: "EVENT_PASS_MISSING_TIER_PROTECTION_FEATURE_GATE_SR"
+@@ -160475,6 +158490,16 @@
+   }
+ }
+ template {
++  template_id: "FIX_EVENT_MAP_BLACK_FLASH_FEATURE_GATE_CR"
++  data {
++    template_id: "FIX_EVENT_MAP_BLACK_FLASH_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "FLAIR_FREE_BUNDLE_0"
+   data {
+     template_id: "FLAIR_FREE_BUNDLE_0"
+@@ -174793,6 +172818,16 @@
+   }
+ }
+ template {
++  template_id: "FRIEND_PAGE_BB_UI_FEATURE_GATE_CR"
++  data {
++    template_id: "FRIEND_PAGE_BB_UI_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "FUSION_RESOURCE_BLACK_KYUREM"
+   data {
+     template_id: "FUSION_RESOURCE_BLACK_KYUREM"
+@@ -175378,6 +173413,16 @@
+   }
+ }
+ template {
++  template_id: "INCIDENT_VICTORY_MARK_COMPLETE_FEATURE_GATE_CR"
++  data {
++    template_id: "INCIDENT_VICTORY_MARK_COMPLETE_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "INCIDENT_VISIBILITY_SETTINGS"
+   data {
+     template_id: "INCIDENT_VISIBILITY_SETTINGS"
+@@ -178671,15 +176716,27 @@
+         itemBagDescriptionKey: "item_event_ticket_gray_details_ArmoredMewtwoRaidDay"
+         giftable: true
+         giftItem: ITEM_EVENT_TICKET_S25_2026_03_TO_GIFT
++        cnnkfighcfj: "armored_mewtwo_raid_day_event_name"
+         eventBannerUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4370ef9_PGO-MCS_Armored-Mewtwo-Clones_v3-1024x576.jpg"
+         displayV2Enabled: true
+         backgroundImageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4370ef9_PGO-MCS_Armored-Mewtwo-Clones_v3-1024x576.jpg"
+         eventDatetimeRangeKey: "event_datetime_range_key_ArmoredMewtwoRaidDay"
+         textRewardsKey: "text_rewards_key_ArmoredMewtwoRaidDay"
++        iconRewards {
++          type: ITEM
++          item {
++            item: ITEM_FREE_RAID_TICKET
++            amount: 8
 +          }
-+          isFeaturedPokemon: true
 +        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_12_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_12_FREE"
-+    eventPassTierSettings {
-+      rank: 12
-+      track: FREE
-+      minPointsRequired: 1100
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_ULTRA_BALL
-+          amount: 10
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_12_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_12_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 12
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_ULTRA_BALL
-+          amount: 20
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_13_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_13_FREE"
-+    eventPassTierSettings {
-+      rank: 13
-+      track: FREE
-+      minPointsRequired: 1200
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_HYPER_POTION
-+          amount: 2
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_13_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_13_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 13
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_MAX_POTION
-+          amount: 1
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_14_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_14_FREE"
-+    eventPassTierSettings {
-+      rank: 14
-+      track: FREE
-+      minPointsRequired: 1300
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_REVIVE
-+          amount: 5
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_14_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_14_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 14
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_GOLDEN_RAZZ_BERRY
-+          amount: 5
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_15_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_15_FREE"
-+    eventPassTierSettings {
-+      rank: 15
-+      track: FREE
-+      minPointsRequired: 1400
-+      rewards {
-+        type: POKEMON_ENCOUNTER
-+        pokemonEncounter {
-+          pokemonId: CHARMELEON
-+          pokemonDisplay {
-+            form: CHARMELEON_NORMAL
-+          }
-+          isFeaturedPokemon: true
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_15_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_15_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 15
-+      track: PREMIUM
-+      rewards {
-+        type: POKEMON_ENCOUNTER
-+        pokemonEncounter {
-+          pokemonId: CHARMELEON
-+          pokemonDisplay {
-+            form: CHARMELEON_NORMAL
-+          }
-+          isFeaturedPokemon: true
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_16_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_16_FREE"
-+    eventPassTierSettings {
-+      rank: 16
-+      track: FREE
-+      minPointsRequired: 1500
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_HYPER_POTION
-+          amount: 5
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_16_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_16_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 16
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_XL_RARE_CANDY
-+          amount: 1
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_17_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_17_FREE"
-+    eventPassTierSettings {
-+      rank: 17
-+      track: FREE
-+      minPointsRequired: 1600
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_MAX_POTION
-+          amount: 1
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_17_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_17_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 17
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_MOVE_REROLL_FAST_ATTACK
-+          amount: 1
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_18_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_18_FREE"
-+    eventPassTierSettings {
-+      rank: 18
-+      track: FREE
-+      minPointsRequired: 1700
-+      rewards {
-+        type: STARDUST
-+        stardust: 1000
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_18_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_18_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 18
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_GOLDEN_RAZZ_BERRY
-+          amount: 5
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_19_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_19_FREE"
-+    eventPassTierSettings {
-+      rank: 19
-+      track: FREE
-+      minPointsRequired: 1800
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_GOLDEN_RAZZ_BERRY
-+          amount: 5
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_19_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_19_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 19
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_XL_RARE_CANDY
-+          amount: 1
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_1_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_1_FREE"
-+    eventPassTierSettings {
-+      rank: 1
-+      track: FREE
-+      rewards {
-+        type: PLAYER_ATTRIBUTE
-+        playerAttribute {
-+          key: "live_ops_event_pass_2027_synapse_winter_home_transfer_energy_per_hour_free"
-+          value: "7"
-+          durationMins: 12120
-+        }
-+      }
-+      bonusSettings {
-+        eventName: "home_transporter_energy"
-+        bonusBoxes {
-+          text: "live_ops_event_pass_2027_synapse_winter_home_transfer_energy"
-+          iconType: TIMER
-+        }
-+      }
-+      activeBonusDisplaySettings {
-+        eventName: "go_pass_cumulative_bonuses_header"
-+        bonusBoxes {
-+          text: "live_ops_event_pass_2027_synapse_winter_home_transfer_energy"
-+          iconType: TIMER
-+        }
-+      }
-+      isMilestoneRank: true
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_1_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_1_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 1
-+      track: PREMIUM
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_20_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_20_FREE"
-+    eventPassTierSettings {
-+      rank: 20
-+      track: FREE
-+      minPointsRequired: 1900
-+      rewards {
-+        type: PLAYER_ATTRIBUTE
-+        playerAttribute {
-+          key: "live_ops_event_pass_2027_synapse_winter_raid_xp_flat_bonus_free"
-+          value: "3000"
-+          durationMins: 12120
-+        }
-+      }
-+      bonusSettings {
-+        eventName: "bonus_3000_raid_xp"
-+        bonusBoxes {
-+          text: "bonus_3000_raid_xp"
-+          iconType: RAID
-+        }
-+      }
-+      activeBonusDisplaySettings {
-+        eventName: "go_pass_cumulative_bonuses_header"
-+        bonusBoxes {
-+          text: "bonus_3000_raid_xp"
-+          iconType: RAID
-+        }
-+        bonusBoxes {
-+          text: "catch_candy_double"
-+          iconType: CANDY_GENERAL
-+        }
-+        bonusBoxes {
-+          text: "live_ops_event_pass_2027_synapse_winter_home_transfer_energy"
-+          iconType: TIMER
-+        }
-+      }
-+      isMilestoneRank: true
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_20_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_20_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 20
-+      track: PREMIUM
-+      rewards {
-+        type: PLAYER_ATTRIBUTE
-+        playerAttribute {
-+          key: "live_ops_event_pass_2027_synapse_winter_daily_free_raid_passes_paid"
-+          value: "2"
-+          durationMins: 12120
-+        }
-+      }
-+      bonusSettings {
-+        eventName: "bonus_two_free_raid_passes"
-+        bonusBoxes {
-+          text: "bonus_two_free_raid_passes"
-+          iconType: RAID
-+        }
-+      }
-+      activeBonusDisplaySettings {
-+        eventName: "go_pass_cumulative_bonuses_header"
-+        bonusBoxes {
-+          text: "bonus_two_free_raid_passes"
-+          iconType: RAID
-+        }
-+        bonusBoxes {
-+          text: "bonus_3000_raid_xp"
-+          iconType: RAID
-+        }
-+        bonusBoxes {
-+          text: "catch_candy_double"
-+          iconType: CANDY_GENERAL
-+        }
-+        bonusBoxes {
-+          text: "live_ops_event_pass_2027_synapse_winter_home_transfer_energy"
-+          iconType: TIMER
-+        }
-+      }
-+      isMilestoneRank: true
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_21_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_21_FREE"
-+    eventPassTierSettings {
-+      rank: 21
-+      track: FREE
-+      minPointsRequired: 2000
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_MAX_REVIVE
-+          amount: 3
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_21_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_21_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 21
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_PAID_RAID_TICKET
-+          amount: 1
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_22_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_22_FREE"
-+    eventPassTierSettings {
-+      rank: 22
-+      track: FREE
-+      minPointsRequired: 2100
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_GOLDEN_RAZZ_BERRY
-+          amount: 5
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_22_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_22_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 22
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_GOLDEN_PINAP_BERRY
-+          amount: 5
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_23_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_23_FREE"
-+    eventPassTierSettings {
-+      rank: 23
-+      track: FREE
-+      minPointsRequired: 2200
-+      rewards {
-+        type: POKEMON_ENCOUNTER
-+        pokemonEncounter {
-+          pokemonId: ABSOL
-+          pokemonDisplay {
-+            form: ABSOL_NORMAL
-+          }
-+          isFeaturedPokemon: true
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_23_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_23_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 23
-+      track: PREMIUM
-+      rewards {
-+        type: POKEMON_ENCOUNTER
-+        pokemonEncounter {
-+          pokemonId: ABSOL
-+          pokemonDisplay {
-+            form: ABSOL_NORMAL
-+          }
-+          isFeaturedPokemon: true
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_24_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_24_FREE"
-+    eventPassTierSettings {
-+      rank: 24
-+      track: FREE
-+      minPointsRequired: 2300
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_GOLDEN_RAZZ_BERRY
-+          amount: 5
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_24_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_24_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 24
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_GOLDEN_PINAP_BERRY
-+          amount: 5
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_25_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_25_FREE"
-+    eventPassTierSettings {
-+      rank: 25
-+      track: FREE
-+      minPointsRequired: 2400
-+      rewards {
-+        type: CANDY
-+        candy {
-+          pokemonId: GIBLE
-+          amount: 15
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_25_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_25_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 25
-+      track: PREMIUM
-+      rewards {
-+        type: POKEMON_ENCOUNTER
-+        pokemonEncounter {
-+          pokemonId: GIBLE
-+          pokemonDisplay {
-+            form: GIBLE_NORMAL
-+          }
-+          isFeaturedPokemon: true
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_26_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_26_FREE"
-+    eventPassTierSettings {
-+      rank: 26
-+      track: FREE
-+      minPointsRequired: 2500
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_MAX_POTION
-+          amount: 3
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_26_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_26_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 26
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_MAX_POTION
-+          amount: 3
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_27_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_27_FREE"
-+    eventPassTierSettings {
-+      rank: 27
-+      track: FREE
-+      minPointsRequired: 2600
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_GOLDEN_PINAP_BERRY
-+          amount: 5
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_27_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_27_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 27
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_MOVE_REROLL_SPECIAL_ATTACK
-+          amount: 1
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_28_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_28_FREE"
-+    eventPassTierSettings {
-+      rank: 28
-+      track: FREE
-+      minPointsRequired: 2700
-+      rewards {
-+        type: POKEMON_ENCOUNTER
-+        pokemonEncounter {
-+          pokemonId: INCINEROAR
-+          pokemonDisplay {
-+            form: INCINEROAR_NORMAL
-+          }
-+          isFeaturedPokemon: true
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_28_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_28_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 28
-+      track: PREMIUM
-+      rewards {
-+        type: POKEMON_ENCOUNTER
-+        pokemonEncounter {
-+          pokemonId: INCINEROAR
-+          pokemonDisplay {
-+            form: INCINEROAR_NORMAL
-+          }
-+          isFeaturedPokemon: true
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_29_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_29_FREE"
-+    eventPassTierSettings {
-+      rank: 29
-+      track: FREE
-+      minPointsRequired: 2800
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_GOLDEN_PINAP_BERRY
-+          amount: 10
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_29_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_29_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 29
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_PAID_RAID_TICKET
-+          amount: 1
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_2_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_2_FREE"
-+    eventPassTierSettings {
-+      rank: 2
-+      track: FREE
-+      minPointsRequired: 100
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_REVIVE
-+          amount: 2
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_2_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_2_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 2
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_REVIVE
-+          amount: 5
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_30_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_30_FREE"
-+    eventPassTierSettings {
-+      rank: 30
-+      track: FREE
-+      minPointsRequired: 2900
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_PAID_RAID_TICKET
-+          amount: 1
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_30_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_30_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 30
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_MOVE_REROLL_ELITE_SPECIAL_ATTACK
-+          amount: 1
-+        }
-+      }
-+      isMilestoneRank: true
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_31_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_31_FREE"
-+    eventPassTierSettings {
-+      rank: 31
-+      track: FREE
-+      minPointsRequired: 3000
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_31_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_31_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 31
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_32_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_32_FREE"
-+    eventPassTierSettings {
-+      rank: 32
-+      track: FREE
-+      minPointsRequired: 3100
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_32_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_32_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 32
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_33_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_33_FREE"
-+    eventPassTierSettings {
-+      rank: 33
-+      track: FREE
-+      minPointsRequired: 3200
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_33_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_33_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 33
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_34_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_34_FREE"
-+    eventPassTierSettings {
-+      rank: 34
-+      track: FREE
-+      minPointsRequired: 3300
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_34_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_34_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 34
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_35_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_35_FREE"
-+    eventPassTierSettings {
-+      rank: 35
-+      track: FREE
-+      minPointsRequired: 3400
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_35_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_35_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 35
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_36_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_36_FREE"
-+    eventPassTierSettings {
-+      rank: 36
-+      track: FREE
-+      minPointsRequired: 3500
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_36_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_36_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 36
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_37_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_37_FREE"
-+    eventPassTierSettings {
-+      rank: 37
-+      track: FREE
-+      minPointsRequired: 3600
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_37_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_37_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 37
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_38_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_38_FREE"
-+    eventPassTierSettings {
-+      rank: 38
-+      track: FREE
-+      minPointsRequired: 3700
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_38_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_38_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 38
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_39_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_39_FREE"
-+    eventPassTierSettings {
-+      rank: 39
-+      track: FREE
-+      minPointsRequired: 3800
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_39_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_39_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 39
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_3_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_3_FREE"
-+    eventPassTierSettings {
-+      rank: 3
-+      track: FREE
-+      minPointsRequired: 200
-+      rewards {
-+        type: STARDUST
-+        stardust: 500
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_3_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_3_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 3
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 1500
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_40_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_40_FREE"
-+    eventPassTierSettings {
-+      rank: 40
-+      track: FREE
-+      minPointsRequired: 3900
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_40_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_40_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 40
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_41_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_41_FREE"
-+    eventPassTierSettings {
-+      rank: 41
-+      track: FREE
-+      minPointsRequired: 4000
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_41_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_41_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 41
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_42_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_42_FREE"
-+    eventPassTierSettings {
-+      rank: 42
-+      track: FREE
-+      minPointsRequired: 4100
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_42_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_42_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 42
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_43_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_43_FREE"
-+    eventPassTierSettings {
-+      rank: 43
-+      track: FREE
-+      minPointsRequired: 4200
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_43_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_43_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 43
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_44_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_44_FREE"
-+    eventPassTierSettings {
-+      rank: 44
-+      track: FREE
-+      minPointsRequired: 4300
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_44_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_44_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 44
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_45_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_45_FREE"
-+    eventPassTierSettings {
-+      rank: 45
-+      track: FREE
-+      minPointsRequired: 4400
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_45_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_45_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 45
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_46_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_46_FREE"
-+    eventPassTierSettings {
-+      rank: 46
-+      track: FREE
-+      minPointsRequired: 4500
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_46_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_46_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 46
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_47_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_47_FREE"
-+    eventPassTierSettings {
-+      rank: 47
-+      track: FREE
-+      minPointsRequired: 4600
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_47_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_47_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 47
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_48_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_48_FREE"
-+    eventPassTierSettings {
-+      rank: 48
-+      track: FREE
-+      minPointsRequired: 4700
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_48_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_48_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 48
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_49_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_49_FREE"
-+    eventPassTierSettings {
-+      rank: 49
-+      track: FREE
-+      minPointsRequired: 4800
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_49_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_49_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 49
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_4_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_4_FREE"
-+    eventPassTierSettings {
-+      rank: 4
-+      track: FREE
-+      minPointsRequired: 300
-+      rewards {
-+        type: CANDY
-+        candy {
-+          pokemonId: STARLY
-+          amount: 15
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_4_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_4_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 4
-+      track: PREMIUM
-+      rewards {
-+        type: POKEMON_ENCOUNTER
-+        pokemonEncounter {
-+          pokemonId: STARLY
-+          pokemonDisplay {
-+            form: STARLY_NORMAL
-+          }
-+          isFeaturedPokemon: true
++        iconRewards {
++          type: STARDUST
++          stardust: 2
 +        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_50_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_50_FREE"
-+    eventPassTierSettings {
-+      rank: 50
-+      track: FREE
-+      minPointsRequired: 4900
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_50_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_50_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 50
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_51_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_51_FREE"
-+    eventPassTierSettings {
-+      rank: 51
-+      track: FREE
-+      minPointsRequired: 5000
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_51_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_51_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 51
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_52_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_52_FREE"
-+    eventPassTierSettings {
-+      rank: 52
-+      track: FREE
-+      minPointsRequired: 5100
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_52_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_52_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 52
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_53_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_53_FREE"
-+    eventPassTierSettings {
-+      rank: 53
-+      track: FREE
-+      minPointsRequired: 5200
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_53_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_53_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 53
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_54_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_54_FREE"
-+    eventPassTierSettings {
-+      rank: 54
-+      track: FREE
-+      minPointsRequired: 5300
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_54_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_54_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 54
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_55_FREE"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_55_FREE"
-+    eventPassTierSettings {
-+      rank: 55
-+      track: FREE
-+      minPointsRequired: 5400
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_55_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_55_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 55
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_56_FREE"
+         detailsLinkKey: "details_link_key_armored_mewtwo_raid_day"
+         clientEventStartTimeUtcMs: 1797638400000
+         clientEventEndTimeUtcMs: 1797724740000
+-        27: "general1.ticket.5"
++        27: "general2.ticket.9"
+       }
+       ignoreInventorySpace: true
+       nameOverride: "general1.ticket.5_ArmoredMewtwoRaidDay"
+@@ -179771,6 +177828,261 @@
+   }
+ }
+ template {
++  template_id: "ITEM_MEMORY_SHARD_BUG"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_56_FREE"
-+    eventPassTierSettings {
-+      rank: 56
-+      track: FREE
-+      minPointsRequired: 5500
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
++    template_id: "ITEM_MEMORY_SHARD_BUG"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_BUG
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_56_PREMIUM"
++  template_id: "ITEM_MEMORY_SHARD_DARK"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_56_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 56
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
++    template_id: "ITEM_MEMORY_SHARD_DARK"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_DARK
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_57_FREE"
++  template_id: "ITEM_MEMORY_SHARD_DRAGON"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_57_FREE"
-+    eventPassTierSettings {
-+      rank: 57
-+      track: FREE
-+      minPointsRequired: 5600
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
++    template_id: "ITEM_MEMORY_SHARD_DRAGON"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_DRAGON
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_57_PREMIUM"
++  template_id: "ITEM_MEMORY_SHARD_ELECTRIC"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_57_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 57
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
++    template_id: "ITEM_MEMORY_SHARD_ELECTRIC"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_ELECTRIC
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_58_FREE"
++  template_id: "ITEM_MEMORY_SHARD_FAIRY"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_58_FREE"
-+    eventPassTierSettings {
-+      rank: 58
-+      track: FREE
-+      minPointsRequired: 5700
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
++    template_id: "ITEM_MEMORY_SHARD_FAIRY"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_FAIRY
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_58_PREMIUM"
++  template_id: "ITEM_MEMORY_SHARD_FIGHTING"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_58_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 58
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
++    template_id: "ITEM_MEMORY_SHARD_FIGHTING"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_FIGHTING
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_59_FREE"
++  template_id: "ITEM_MEMORY_SHARD_FIRE"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_59_FREE"
-+    eventPassTierSettings {
-+      rank: 59
-+      track: FREE
-+      minPointsRequired: 5800
-+      rewards {
-+        type: STARDUST
-+        stardust: 50
-+      }
++    template_id: "ITEM_MEMORY_SHARD_FIRE"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_FIRE
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_59_PREMIUM"
++  template_id: "ITEM_MEMORY_SHARD_FLYING"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_59_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 59
-+      track: PREMIUM
-+      rewards {
-+        type: STARDUST
-+        stardust: 100
-+      }
++    template_id: "ITEM_MEMORY_SHARD_FLYING"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_FLYING
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_5_FREE"
++  template_id: "ITEM_MEMORY_SHARD_GHOST"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_5_FREE"
-+    eventPassTierSettings {
-+      rank: 5
-+      track: FREE
-+      minPointsRequired: 400
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_HYPER_POTION
-+          amount: 2
-+        }
-+      }
-+    }
-+  }
-+}
-+template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_5_PREMIUM"
-+  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_5_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 5
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_MOVE_REROLL_SPECIAL_ATTACK
-+          amount: 1
-+        }
-+      }
++    template_id: "ITEM_MEMORY_SHARD_GHOST"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_GHOST
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_60_FREE"
++  template_id: "ITEM_MEMORY_SHARD_GRASS"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_60_FREE"
-+    eventPassTierSettings {
-+      rank: 60
-+      track: FREE
-+      minPointsRequired: 5900
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_MAX_POTION
-+          amount: 3
-+        }
-+      }
++    template_id: "ITEM_MEMORY_SHARD_GRASS"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_GRASS
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_60_PREMIUM"
++  template_id: "ITEM_MEMORY_SHARD_GROUND"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_60_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 60
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_MAX_REVIVE
-+          amount: 3
-+        }
-+      }
++    template_id: "ITEM_MEMORY_SHARD_GROUND"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_GROUND
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_6_FREE"
++  template_id: "ITEM_MEMORY_SHARD_ICE"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_6_FREE"
-+    eventPassTierSettings {
-+      rank: 6
-+      track: FREE
-+      minPointsRequired: 500
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_GREAT_BALL
-+          amount: 10
-+        }
-+      }
++    template_id: "ITEM_MEMORY_SHARD_ICE"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_ICE
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_6_PREMIUM"
++  template_id: "ITEM_MEMORY_SHARD_POISON"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_6_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 6
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_GREAT_BALL
-+          amount: 20
-+        }
-+      }
++    template_id: "ITEM_MEMORY_SHARD_POISON"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_POISON
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_7_FREE"
++  template_id: "ITEM_MEMORY_SHARD_PSYCHIC"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_7_FREE"
-+    eventPassTierSettings {
-+      rank: 7
-+      track: FREE
-+      minPointsRequired: 600
-+      rewards {
-+        type: POKEMON_ENCOUNTER
-+        pokemonEncounter {
-+          pokemonId: WIMPOD
-+          pokemonDisplay {
-+            form: WIMPOD_NORMAL
-+          }
-+          isFeaturedPokemon: true
-+        }
-+      }
++    template_id: "ITEM_MEMORY_SHARD_PSYCHIC"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_PSYCHIC
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_7_PREMIUM"
++  template_id: "ITEM_MEMORY_SHARD_ROCK"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_7_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 7
-+      track: PREMIUM
-+      rewards {
-+        type: POKEMON_ENCOUNTER
-+        pokemonEncounter {
-+          pokemonId: WIMPOD
-+          pokemonDisplay {
-+            form: WIMPOD_NORMAL
-+          }
-+          isFeaturedPokemon: true
-+        }
-+      }
++    template_id: "ITEM_MEMORY_SHARD_ROCK"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_ROCK
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_8_FREE"
++  template_id: "ITEM_MEMORY_SHARD_STEEL"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_8_FREE"
-+    eventPassTierSettings {
-+      rank: 8
-+      track: FREE
-+      minPointsRequired: 700
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_HYPER_POTION
-+          amount: 5
-+        }
-+      }
++    template_id: "ITEM_MEMORY_SHARD_STEEL"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_STEEL
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_8_PREMIUM"
++  template_id: "ITEM_MEMORY_SHARD_WATER"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_8_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 8
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_ULTRA_BALL
-+          amount: 7
-+        }
-+      }
++    template_id: "ITEM_MEMORY_SHARD_WATER"
++    itemSettings {
++      itemId: ITEM_MEMORY_SHARD_WATER
++      itemType: ITEM_TYPE_EVOLUTION_REQUIREMENT
++      category: ITEM_CATEGORY_EVOLUTION_REQUIREMENT
++      dropTrainerLevel: 1
++      ignoreInventorySpace: true
++      itemCap: 50000
++      hideItemInInventory: true
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_9_FREE"
+   template_id: "ITEM_METAL_COAT"
+   data {
+     template_id: "ITEM_METAL_COAT"
+@@ -186464,6 +184776,16 @@
+   }
+ }
+ template {
++  template_id: "MASKED_GPU_PANEL_STYLE_FEATURE_GATE_CR"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_9_FREE"
-+    eventPassTierSettings {
-+      rank: 9
-+      track: FREE
-+      minPointsRequired: 800
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_ULTRA_BALL
-+          amount: 7
-+        }
-+      }
++    template_id: "MASKED_GPU_PANEL_STYLE_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
 +    }
 +  }
 +}
 +template {
-+  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_9_PREMIUM"
+   template_id: "MATERIAL_OVERRIDE_ENTRY_CHECKER_CACHE_FEATURE_GATE_CR"
+   data {
+     template_id: "MATERIAL_OVERRIDE_ENTRY_CHECKER_CACHE_FEATURE_GATE_CR"
+@@ -186474,6 +184796,16 @@
+   }
+ }
+ template {
++  template_id: "MAX_BATTLE_INVITE_BOSS_SPRITE_FIX_FEATURE_GATE_CR"
 +  data {
-+    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_9_PREMIUM"
-+    eventPassTierSettings {
-+      rank: 9
-+      track: PREMIUM
-+      rewards {
-+        type: ITEM
-+        item {
-+          item: ITEM_PAID_RAID_TICKET
-+          amount: 1
-+        }
-+      }
++    template_id: "MAX_BATTLE_INVITE_BOSS_SPRITE_FIX_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
 +    }
 +  }
 +}
 +template {
-+  template_id: "MEP_BATTLE_DURABILITY_FEATURE_GATE"
+   template_id: "MEETUP_REMINDER_NOTIFICATIONS_FEATURE_GATE"
+   data {
+     template_id: "MEETUP_REMINDER_NOTIFICATIONS_FEATURE_GATE"
+@@ -190874,6 +189206,31 @@
+   }
+ }
+ template {
++  template_id: "MEMORY_CLEANUP_FEATURE_GATE"
 +  data {
-+    template_id: "MEP_BATTLE_DURABILITY_FEATURE_GATE"
++    template_id: "MEMORY_CLEANUP_FEATURE_GATE"
 +    featureGate {
 +      status: 1
 +      rolloutPercentage: 100
 +      subFeatureGateList {
-+        name: "MEP_RAID_BATTLE_SUB_GATE"
++        name: "MEMORY_CLEANUP_MAP"
 +        status: 1
 +        rolloutPercentage: 100
 +      }
-+      minClientVersion: "0.437.0"
++      subFeatureGateList {
++        name: "MEMORY_CLEANUP_QUESTS"
++        status: 1
++        rolloutPercentage: 100
++      }
++      subFeatureGateList {
++        name: "MEMORY_CLEANUP_ENCOUNTER"
++        status: 1
++        rolloutPercentage: 100
++      }
 +    }
 +  }
 +}
 +template {
-+  template_id: "SPATIAL_DISCOVERY_FEATURE_GATE"
+   template_id: "MEP_BATTLE_DURABILITY_FEATURE_GATE"
+   data {
+     template_id: "MEP_BATTLE_DURABILITY_FEATURE_GATE"
+@@ -211997,6 +210354,16 @@
+   }
+ }
+ template {
++  template_id: "POKEDEX_GENDER_FORM_CAPTURE_FIX_FEATURE_GATE_CR"
 +  data {
-+    template_id: "SPATIAL_DISCOVERY_FEATURE_GATE"
++    template_id: "POKEDEX_GENDER_FORM_CAPTURE_FIX_FEATURE_GATE_CR"
 +    featureGate {
 +      status: 1
 +      rolloutPercentage: 100
-+      subFeatureGateList {
-+        name: "FORT_DETAILS_SUB_FEATURE_GATE"
-+        status: 1
-+        rolloutPercentage: 100
-+      }
-+      subFeatureGateList {
-+        name: "GET_STATION_INFO_SUB_FEATURE_GATE"
-+        status: 1
-+        rolloutPercentage: 100
-+      }
-+      subFeatureGateList {
-+        name: "GET_ROUTES_SUB_FEATURE_GATE"
-+        status: 1
-+        rolloutPercentage: 100
-+      }
-+      subFeatureGateList {
-+        name: "GET_MAP_OBJECTS_SUB_FEATURE_GATE"
-+        status: 1
-+        rolloutPercentage: 100
-+      }
-+      subFeatureGateList {
-+        name: "GET_MAP_FORTS_SUB_FEATURE_GATE"
-+        status: 1
-+        rolloutPercentage: 100
-+      }
 +    }
 +  }
 +}
 +template {
-+  template_id: "december2_2026_deluxe_event_pass_track_unlock"
+   template_id: "POKEDEX_REGION_MATERIAL_MEMORY_LEAK_FIX_FEATURE_GATE_CR"
+   data {
+     template_id: "POKEDEX_REGION_MATERIAL_MEMORY_LEAK_FIX_FEATURE_GATE_CR"
+@@ -212066,6 +210433,16 @@
+   }
+ }
+ template {
++  template_id: "POKEMON_INVENTORY_BULK_SCROLL_ANCHOR_FEATURE_GATE_CR"
 +  data {
-+    template_id: "december2_2026_deluxe_event_pass_track_unlock"
-+    iapItemDisplay {
-+      sku: "pgorelease.december2_2026_deluxe_event_pass_track_unlock"
-+      sortOrder: 1
-+      title: "season_pass_premium_track_title_horizons_fall_2026"
-+      description: "deluxe_event_pass_track_unlock_description"
-+      skuEnableTime: "2026-09-01T00:00:00"
-+      skuDisableTime: "2026-12-14T20:00:00"
-+      skuEnableTimeUtcMs: 1788220800000
-+      skuDisableTimeUtcMs: 1797278400000
-+      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg"
-+      useEnvironmentPrefix: true
++    template_id: "POKEMON_INVENTORY_BULK_SCROLL_ANCHOR_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
 +    }
 +  }
 +}
 +template {
-+  template_id: "december2_2026_deluxe_event_pass_track_unlock_plus_points"
+   template_id: "POKEMON_INVENTORY_LONG_HOLD_DUPLICATE_FAVORITE_FEATURE_GATE_CR"
+   data {
+     template_id: "POKEMON_INVENTORY_LONG_HOLD_DUPLICATE_FAVORITE_FEATURE_GATE_CR"
+@@ -212942,6 +211319,16 @@
+   }
+ }
+ template {
++  template_id: "POLL_SPAWNABLE_POKEMON_WAIT_FOR_LOCATION_FEATURE_GATE_CR"
 +  data {
-+    template_id: "december2_2026_deluxe_event_pass_track_unlock_plus_points"
-+    iapItemDisplay {
-+      sku: "pgorelease.december2_2026_deluxe_event_pass_track_unlock_plus_points"
-+      sortOrder: 1
-+      title: "season_pass_premium_track_plus_six_ranks_title_horizons_fall_2026"
-+      description: "event_pass_plus_points_6_ranks_description"
-+      skuEnableTime: "2026-09-01T00:00:00"
-+      skuDisableTime: "2026-12-14T20:00:00"
-+      skuEnableTimeUtcMs: 1788220800000
-+      skuDisableTimeUtcMs: 1797278400000
-+      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg"
-+      useEnvironmentPrefix: true
++    template_id: "POLL_SPAWNABLE_POKEMON_WAIT_FOR_LOCATION_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
 +    }
 +  }
 +}
 +template {
-+  template_id: "december2_2026_deluxe_event_pass_track_unlock_redirect"
+   template_id: "POOL_TRIMMER_FEATURE_GATE"
+   data {
+     template_id: "POOL_TRIMMER_FEATURE_GATE"
+@@ -212974,6 +211361,16 @@
+   }
+ }
+ template {
++  template_id: "POWER_SPOT_TOPPER_HEIGHT_FIX_FEATURE_GATE_CR"
 +  data {
-+    template_id: "december2_2026_deluxe_event_pass_track_unlock_redirect"
++    template_id: "POWER_SPOT_TOPPER_HEIGHT_FIX_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "POWER_UP_POKESTOP_SHARED_SETTINGS"
+   data {
+     template_id: "POWER_UP_POKESTOP_SHARED_SETTINGS"
+@@ -213056,6 +211453,16 @@
+   }
+ }
+ template {
++  template_id: "PROFILE_KEEP_SCROLL_ON_REFRESH_FEATURE_GATE_CR"
++  data {
++    template_id: "PROFILE_KEEP_SCROLL_ON_REFRESH_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "PTC_OAUTH_SETTINGS"
+   data {
+     template_id: "PTC_OAUTH_SETTINGS"
+@@ -213067,6 +211474,26 @@
+   }
+ }
+ template {
++  template_id: "PVP_CHALLENGE_CONFIRMATION_LOCK_FEATURE_GATE_CR"
++  data {
++    template_id: "PVP_CHALLENGE_CONFIRMATION_LOCK_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
++  template_id: "QUEST_DESC_OVERRIDE_FEATURE_GATE_CR"
++  data {
++    template_id: "QUEST_DESC_OVERRIDE_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "QUEST_DIALOGUE_INBOX_SETTINGS"
+   data {
+     template_id: "QUEST_DIALOGUE_INBOX_SETTINGS"
+@@ -213236,6 +211663,36 @@
+   }
+ }
+ template {
++  template_id: "QUICK_MEGA_CLOSE_POPUPS_WITH_FLOW_FEATURE_GATE_CR"
++  data {
++    template_id: "QUICK_MEGA_CLOSE_POPUPS_WITH_FLOW_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
++  template_id: "QUICK_SHOP_MORE_OPENS_COINS_FEATURE_GATE_CR"
++  data {
++    template_id: "QUICK_SHOP_MORE_OPENS_COINS_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
++  template_id: "QUICK_SHOP_SEPARATE_BUNDLE_SUPPORT_FEATURE_GATE_CR"
++  data {
++    template_id: "QUICK_SHOP_SEPARATE_BUNDLE_SUPPORT_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "RAIDCOIN_MATERIAL_MEMORY_LEAK_FIX_FEATURE_GATE_CR"
+   data {
+     template_id: "RAIDCOIN_MATERIAL_MEMORY_LEAK_FIX_FEATURE_GATE_CR"
+@@ -213392,6 +211849,16 @@
+   }
+ }
+ template {
++  template_id: "RAID_DOUBLE_COMPLETION_FIX_FEATURE_GATE_CR"
++  data {
++    template_id: "RAID_DOUBLE_COMPLETION_FIX_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "RAID_ENTRY_COST_SETTINGS"
+   data {
+     template_id: "RAID_ENTRY_COST_SETTINGS"
+@@ -213582,6 +212049,16 @@
+   }
+ }
+ template {
++  template_id: "RAID_ORANGE_LOBBY_REWARDS_FLOW_FEATURE_GATE_CR"
++  data {
++    template_id: "RAID_ORANGE_LOBBY_REWARDS_FLOW_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "RAID_RSVP_REMOTE_JOIN_FIX_FEATURE_GATE_CR"
+   data {
+     template_id: "RAID_RSVP_REMOTE_JOIN_FIX_FEATURE_GATE_CR"
+@@ -213592,6 +212069,26 @@
+   }
+ }
+ template {
++  template_id: "RANDOM_OWNED_FEATURED_STICKER_ICON_FEATURE_GATE_CR"
++  data {
++    template_id: "RANDOM_OWNED_FEATURED_STICKER_ICON_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
++  template_id: "RARE_CANDY_CONVERSION_CURRENT_COUNTS_FEATURE_GATE_CR"
++  data {
++    template_id: "RARE_CANDY_CONVERSION_CURRENT_COUNTS_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "REAPPLY_MATERIAL_STATE_DELEGATE_CACHE_FEATURE_GATE_CR"
+   data {
+     template_id: "REAPPLY_MATERIAL_STATE_DELEGATE_CACHE_FEATURE_GATE_CR"
+@@ -214075,9 +212572,9 @@
+   }
+ }
+ template {
+-  template_id: "SEAF_GET_MAP_OBJECTS_RATE_LIMITER_FEATURE_GATE"
++  template_id: "SCROLLABLE_MODAL_LAYOUT_FEATURE_GATE_CR"
+   data {
+-    template_id: "SEAF_GET_MAP_OBJECTS_RATE_LIMITER_FEATURE_GATE"
++    template_id: "SCROLLABLE_MODAL_LAYOUT_FEATURE_GATE_CR"
+     featureGate {
+       status: 1
+       rolloutPercentage: 100
+@@ -250672,6 +249169,16 @@
+   }
+ }
+ template {
++  template_id: "STAMP_RALLY_MINI_GAME_COMPLETED_TEXT_FIX_FEATURE_GATE_CR"
++  data {
++    template_id: "STAMP_RALLY_MINI_GAME_COMPLETED_TEXT_FIX_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "STAMP_RALLY_TIME_TRAVEL_SERVER_FEATURE_GATE"
+   data {
+     template_id: "STAMP_RALLY_TIME_TRAVEL_SERVER_FEATURE_GATE"
+@@ -269015,6 +267522,26 @@
+   }
+ }
+ template {
++  template_id: "TODAY_VIEW_V3_GO_PASS_KEEP_SELECTED_PASS_FEATURE_GATE_CR"
++  data {
++    template_id: "TODAY_VIEW_V3_GO_PASS_KEEP_SELECTED_PASS_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
++  template_id: "TODAY_VIEW_V3_GO_PASS_NEIGHBOR_PRELOAD_FEATURE_GATE_CR"
++  data {
++    template_id: "TODAY_VIEW_V3_GO_PASS_NEIGHBOR_PRELOAD_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "TODAY_VIEW_V3_INCREMENTAL_CLEANUP_FEATURE_GATE"
+   data {
+     template_id: "TODAY_VIEW_V3_INCREMENTAL_CLEANUP_FEATURE_GATE"
+@@ -269030,6 +267557,26 @@
+   }
+ }
+ template {
++  template_id: "TODAY_VIEW_V3_IN_PLACE_REDRAW_FEATURE_GATE_CR"
++  data {
++    template_id: "TODAY_VIEW_V3_IN_PLACE_REDRAW_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
++  template_id: "TODAY_VIEW_V3_LAZY_PAGE_BUILD_FEATURE_GATE_CR"
++  data {
++    template_id: "TODAY_VIEW_V3_LAZY_PAGE_BUILD_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "TODAY_VIEW_V3_LOAD_PRESENTATION_FEATURE_GATE"
+   data {
+     template_id: "TODAY_VIEW_V3_LOAD_PRESENTATION_FEATURE_GATE"
+@@ -269530,6 +268077,16 @@
+   }
+ }
+ template {
++  template_id: "UNEVEN_GROUND_SHADOW_PROJECTION_FEATURE_GATE_CR"
++  data {
++    template_id: "UNEVEN_GROUND_SHADOW_PROJECTION_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "UNIFIED_SKU_FEATURE_GATE"
+   data {
+     template_id: "UNIFIED_SKU_FEATURE_GATE"
+@@ -269560,6 +268117,16 @@
+   }
+ }
+ template {
++  template_id: "USE_DOWNSCALING_BY_DEFAULT_FEATURE_GATE_CR"
++  data {
++    template_id: "USE_DOWNSCALING_BY_DEFAULT_FEATURE_GATE_CR"
++    featureGate {
++      status: 1
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
+   template_id: "USE_GMT_SKU_DATA_CODE_GATE"
+   data {
+     template_id: "USE_GMT_SKU_DATA_CODE_GATE"
+@@ -511547,61 +510114,6 @@
+   }
+ }
+ template {
+-  template_id: "december1_2026_deluxe_event_pass_track_unlock"
+-  data {
+-    template_id: "december1_2026_deluxe_event_pass_track_unlock"
+-    iapItemDisplay {
+-      sku: "pgorelease.december1_2026_deluxe_event_pass_track_unlock"
+-      sortOrder: 1
+-      title: "live_ops_event_pass_2026_tropical_paradise_deluxe_track_title"
+-      description: "deluxe_event_pass_track_unlock_description"
+-      skuEnableTime: "2026-09-01T00:00:00"
+-      skuDisableTime: "2026-12-09T20:00:00"
+-      skuEnableTimeUtcMs: 1788220800000
+-      skuDisableTimeUtcMs: 1796846400000
+-      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa04832af_PGO-MCS_Tropical_Paradise_Pyukumuku_TICKET_v1-1024x576.jpg"
+-      useEnvironmentPrefix: true
+-    }
+-  }
+-}
+-template {
+-  template_id: "december1_2026_deluxe_event_pass_track_unlock_plus_points"
+-  data {
+-    template_id: "december1_2026_deluxe_event_pass_track_unlock_plus_points"
+-    iapItemDisplay {
+-      sku: "pgorelease.december1_2026_deluxe_event_pass_track_unlock_plus_points"
+-      sortOrder: 1
+-      title: "live_ops_event_pass_2026_tropical_paradise_deluxe_plus_6_ranks_title"
+-      description: "event_pass_plus_points_6_ranks_description"
+-      skuEnableTime: "2026-09-01T00:00:00"
+-      skuDisableTime: "2026-12-09T20:00:00"
+-      skuEnableTimeUtcMs: 1788220800000
+-      skuDisableTimeUtcMs: 1796846400000
+-      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa04832af_PGO-MCS_Tropical_Paradise_Pyukumuku_TICKET_v1-1024x576.jpg"
+-      useEnvironmentPrefix: true
+-    }
+-  }
+-}
+-template {
+-  template_id: "december1_2026_deluxe_event_pass_track_unlock_redirect"
+-  data {
+-    template_id: "december1_2026_deluxe_event_pass_track_unlock_redirect"
+-    iapItemDisplay {
+-      sku: "pgorelease.december1_2026_deluxe_event_pass_track_unlock_redirect"
+-      category: IAP_CATEGORY_GLOBAL_EVENT_TICKET
+-      sortOrder: 1
+-      title: "live_ops_event_pass_2026_tropical_paradise_deluxe_track_title"
+-      description: "deluxe_event_pass_track_unlock_description"
+-      skuEnableTime: "2026-09-01T00:00:00"
+-      skuDisableTime: "2026-12-09T20:00:00"
+-      skuEnableTimeUtcMs: 1788220800000
+-      skuDisableTimeUtcMs: 1796846400000
+-      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa04832af_PGO-MCS_Tropical_Paradise_Pyukumuku_TICKET_v1-1024x576.jpg"
+-      useEnvironmentPrefix: true
+-    }
+-  }
+-}
+-template {
+   template_id: "december2_2026_deluxe_event_pass_track_unlock"
+   data {
+     template_id: "december2_2026_deluxe_event_pass_track_unlock"
+@@ -511733,6 +510245,25 @@
+   }
+ }
+ template {
++  template_id: "general2.ticket.5"
++  data {
++    template_id: "general2.ticket.5"
 +    iapItemDisplay {
-+      sku: "pgorelease.december2_2026_deluxe_event_pass_track_unlock_redirect"
++      sku: "pgorelease.general2.ticket.5"
 +      category: IAP_CATEGORY_GLOBAL_EVENT_TICKET
-+      sortOrder: 1
-+      title: "season_pass_premium_track_title_horizons_fall_2026"
-+      description: "deluxe_event_pass_track_unlock_description"
-+      skuEnableTime: "2026-09-01T00:00:00"
-+      skuDisableTime: "2026-12-14T20:00:00"
-+      skuEnableTimeUtcMs: 1788220800000
-+      skuDisableTimeUtcMs: 1797278400000
-+      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg"
++      sortOrder: 2
++      spriteId: "general1.ticket.2"
++      title: "general1.ticket_CD_Dec2026_title"
++      skuEnableTime: "2025-12-10T10:00:00"
++      skuDisableTime: "2026-12-14T09:00:00"
++      skuEnableTimeUtcMs: 1765360800000
++      skuDisableTimeUtcMs: 1797238800000
++      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F31e2d68a_PGO-MCS_CD_December_Recap_2026_v5-1024x576.jpg"
 +      useEnvironmentPrefix: true
 +    }
 +  }
 +}
-+batch_id: 1796691665471
++template {
+   template_id: "general4.medium.1"
+   data {
+     template_id: "general4.medium.1"
+@@ -518413,7 +516944,58 @@
+     }
+   }
+ }
+-batch_id: 1796790184704
++template {
++  template_id: "BADGE_EVENT_0296"
++  data {
++    template_id: "BADGE_EVENT_0296"
++    badgeSettings {
++      badgeType: BADGE_EVENT_0296
++      badgeRank: 2
++      targets: 100
++      eventBadge: true
++      eventBadgeSettings {
++        obEventBadgeSettingsNumber6: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "bundle.decembercd.20261211.1"
++  data {
++    template_id: "bundle.decembercd.20261211.1"
++    iapItemDisplay {
++      sku: "bundle.decembercd.20261211.1"
++      category: IAP_CATEGORY_BUNDLE
++      sortOrder: 1
++      sale: true
++      spriteId: "bundle.general4.small.1"
++      title: "bundle.general4.small.1_title"
++      skuEnableTime: "2026-12-11T12:00:00"
++      skuDisableTime: "2026-12-13T23:59:59"
++      skuEnableTimeUtcMs: 1796990400000
++      skuDisableTimeUtcMs: 1797206399000
++    }
++  }
++}
++template {
++  template_id: "bundle.decembercd.20261211.2"
++  data {
++    template_id: "bundle.decembercd.20261211.2"
++    iapItemDisplay {
++      sku: "bundle.decembercd.20261211.2"
++      category: IAP_CATEGORY_BUNDLE
++      sortOrder: 2
++      sale: true
++      spriteId: "bundle.general1.medium.1"
++      title: "bundle.general1.medium.1_title"
++      skuEnableTime: "2026-12-11T12:00:00"
++      skuDisableTime: "2026-12-13T23:59:59"
++      skuEnableTimeUtcMs: 1796990400000
++      skuDisableTimeUtcMs: 1797206399000
++    }
++  }
++}
++batch_id: 1797013313926
  experiment_id: 11
  experiment_id: 21
  experiment_id: 101
-@@ -516272,20 +518448,18 @@
- experiment_id: 3032
- experiment_id: 3033
- experiment_id: 3063
--experiment_id: 3134
- experiment_id: 3200
- experiment_id: 3201
- experiment_id: 3202
- experiment_id: 3204
+@@ -518449,10 +517031,14 @@
+ experiment_id: 3205
  experiment_id: 3216
--experiment_id: 3258
--experiment_id: 3572
--experiment_id: 3573
--experiment_id: 3574
--experiment_id: 3575
--experiment_id: 3576
-+experiment_id: 3219
-+experiment_id: 3589
-+experiment_id: 3590
-+experiment_id: 3592
+ experiment_id: 3219
++experiment_id: 3246
+ experiment_id: 3589
+ experiment_id: 3590
++experiment_id: 3591
+ experiment_id: 3592
+ experiment_id: 3639
++experiment_id: 3886
++experiment_id: 3887
  experiment_id: 4989
  experiment_id: 4998
-+experiment_id: 5106
  experiment_id: 5160
- experiment_id: 5162
- experiment_id: 5163
-@@ -516300,9 +518474,9 @@
+@@ -518468,11 +517054,11 @@
+ experiment_id: 7016
  experiment_id: 7019
  experiment_id: 7028
- experiment_id: 7050
--experiment_id: 7052
--experiment_id: 7053
--experiment_id: 7054
-+experiment_id: 7056
-+experiment_id: 7059
-+experiment_id: 7060
+-experiment_id: 7050
+ experiment_id: 7056
+ experiment_id: 7059
+ experiment_id: 7060
+ experiment_id: 7105
++experiment_id: 8524
  experiment_id: 8853
  experiment_id: 8854
  experiment_id: 8931
-@@ -516335,5 +518509,5 @@
+@@ -518504,6 +517090,7 @@
+ experiment_id: 6600436
  experiment_id: 11000099
  experiment_id: 11000115
- experiment_id: 11000770
--experiment_id: 11000780
+-experiment_id: 11000770
++experiment_id: 11000760
  experiment_id: 173173183
-+experiment_id: 183000020
+ experiment_id: 183000020
++experiment_id: 183000030
