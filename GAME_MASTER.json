@@ -377,6 +377,11 @@
                         "name": "ADD_DETAILS_GUI_SHORTCUT",
                         "status": 72927,
                         "rolloutPercentage": 100
+                    },
+                    {
+                        "name": "CONSOLIDATE",
+                        "status": 1,
+                        "rolloutPercentage": 100
                     }
                 ]
             }
@@ -56733,7 +56738,7 @@
                                 }
                             }
                         ],
-                        "target": 1
+                        "target": 15
                     }
                 ],
                 "context": "EVOLUTION_QUEST",
@@ -82117,9 +82122,6 @@
                     "COBALION",
                     "TERRAKION",
                     "VIRIZION",
-                    "LANDORUS",
-                    "RESHIRAM",
-                    "ZEKROM",
                     "KYUREM",
                     "TAPU_KOKO",
                     "TAPU_LELE",
@@ -82131,7 +82133,6 @@
                     "ENAMORUS",
                     "XERNEAS",
                     "YVELTAL",
-                    "MIMIKYU",
                     "ZAPDOS",
                     "HAWLUCHA",
                     "FLAMIGO",
@@ -84138,9 +84139,6 @@
                     "COBALION",
                     "TERRAKION",
                     "VIRIZION",
-                    "LANDORUS",
-                    "RESHIRAM",
-                    "ZEKROM",
                     "KYUREM",
                     "TAPU_KOKO",
                     "TAPU_LELE",
@@ -84151,8 +84149,7 @@
                     "ZAMAZENTA",
                     "ENAMORUS",
                     "XERNEAS",
-                    "YVELTAL",
-                    "MIMIKYU"
+                    "YVELTAL"
                 ],
                 "badgeType": "BADGE_GREAT_LEAGUE",
                 "battlePartyCombatLeagueTemplateId": "COMBAT_LEAGUE_DEFAULT_GREAT",
@@ -95896,9 +95893,6 @@
                     "COBALION",
                     "TERRAKION",
                     "VIRIZION",
-                    "LANDORUS",
-                    "RESHIRAM",
-                    "ZEKROM",
                     "KYUREM",
                     "TAPU_KOKO",
                     "TAPU_LELE",
@@ -95909,8 +95903,7 @@
                     "ZAMAZENTA",
                     "ENAMORUS",
                     "XERNEAS",
-                    "YVELTAL",
-                    "MIMIKYU"
+                    "YVELTAL"
                 ],
                 "badgeType": "BADGE_GREAT_LEAGUE",
                 "battlePartyCombatLeagueTemplateId": "COMBAT_LEAGUE_DEFAULT_GREAT",
@@ -115762,7 +115755,7 @@
         "data": {
             "templateId": "EVENT_SERVER_SETTINGS",
             "eventMapRefreshSettings": {
-                "eventServerSettingsHash": "389a3c48ca92b9226a14001b21062a804273ab00c47c0fa71df455bc6d682c91"
+                "eventServerSettingsHash": "484769a62f4e0466590d0664cf05f427914e6cdaba72145abdf07651bba66698"
             }
         }
     },
@@ -192566,7 +192559,7 @@
             "templateId": "GARBAGE_COLLECT_INCREMENTAL_FEATURE_GATE",
             "featureGate": {
                 "status": 1,
-                "rolloutPercentage": 100,
+                "rolloutPercentage": 1,
                 "subFeatureGateList": [
                     {
                         "name": "GARBAGE_COLLECT_INCREMENTAL_TODAY_VIEW",
@@ -192575,6 +192568,11 @@
                     },
                     {
                         "name": "GARBAGE_COLLECT_INCREMENTAL_ENCOUNTER",
+                        "status": 1,
+                        "rolloutPercentage": 100
+                    },
+                    {
+                        "name": "GARBAGE_COLLECT_INCREMENTAL_MAX_FRAMES",
                         "status": 1,
                         "rolloutPercentage": 100
                     }
@@ -192842,6 +192840,17 @@
             "templateId": "HAPTICS_SETTINGS",
             "hapticsSettings": {
                 "advancedHapticsEnabled": true
+            }
+        }
+    },
+    {
+        "templateId": "HEALTH_CONNECT_FEATURE_GATE",
+        "data": {
+            "templateId": "HEALTH_CONNECT_FEATURE_GATE",
+            "featureGate": {
+                "status": 114567190,
+                "rolloutPercentage": 100,
+                "minClientVersion": "0.439.0"
             }
         }
     },
@@ -194081,7 +194090,9 @@
                     "eventPassId": "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT"
                 },
                 "timePeriodCounters": {
-                    "playerActivity": {}
+                    "playerActivity": {
+                        "limit": 500
+                    }
                 },
                 "hideItemInInventory": true
             }
@@ -197261,8 +197272,7 @@
                 "category": "ITEM_CATEGORY_INCENSE",
                 "dropTrainerLevel": 1,
                 "incense": {
-                    "incenseLifetimeSeconds": 10800,
-                    "spawnTableProbability": 0.9
+                    "incenseLifetimeSeconds": 3600
                 }
             }
         }
@@ -197296,7 +197306,7 @@
                 "eggIncubator": {
                     "incubatorType": "INCUBATOR_DISTANCE",
                     "uses": 3,
-                    "distanceMultiplier": 0.5
+                    "distanceMultiplier": 1.0
                 }
             }
         }
@@ -197312,7 +197322,7 @@
                 "dropTrainerLevel": 100,
                 "eggIncubator": {
                     "incubatorType": "INCUBATOR_DISTANCE",
-                    "distanceMultiplier": 0.5
+                    "distanceMultiplier": 1.0
                 }
             }
         }
@@ -197347,7 +197357,7 @@
                 "eggIncubator": {
                     "incubatorType": "INCUBATOR_DISTANCE",
                     "uses": 3,
-                    "distanceMultiplier": 0.33333334
+                    "distanceMultiplier": 0.6666667
                 }
             }
         }
@@ -197363,7 +197373,7 @@
                 "dropTrainerLevel": 100,
                 "eggIncubator": {
                     "incubatorType": "INCUBATOR_DISTANCE",
-                    "distanceMultiplier": 0.5,
+                    "distanceMultiplier": 1.0,
                     "expiredIncubatorReplacement": {
                         "incubatorReplacement": "ITEM_INCUBATOR_BASIC",
                         "usesCountOverride": 1
@@ -208382,7 +208392,7 @@
                     "sameTypeExtraCatchCandy": 3,
                     "sameTypeExtraCatchXp": 200,
                     "sameTypeExtraCatchCandyXlChance": 0.3,
-                    "selfCpBoostAdditionalLevel": 10
+                    "selfCpBoostAdditionalLevel": 2
                 },
                 "megaEnergyCostToUnlock": 5000,
                 "ftueExpirationTimestamp": "1775001600000"
@@ -209048,6 +209058,26 @@
             "templateId": "MICHELIN_MAP_ZYGARDE_CELL_REWARD_FEATURE_GATE",
             "featureGate": {
                 "status": 58439049,
+                "rolloutPercentage": 100
+            }
+        }
+    },
+    {
+        "templateId": "MICHELIN_NEW_WEATHER_BOOST_RING_FEATURE_GATE",
+        "data": {
+            "templateId": "MICHELIN_NEW_WEATHER_BOOST_RING_FEATURE_GATE",
+            "featureGate": {
+                "status": 1,
+                "rolloutPercentage": 100
+            }
+        }
+    },
+    {
+        "templateId": "MICHELIN_WEATHER_BOOST_QUEST_TUTORIAL_FEATURE_GATE",
+        "data": {
+            "templateId": "MICHELIN_WEATHER_BOOST_QUEST_TUTORIAL_FEATURE_GATE",
+            "featureGate": {
+                "status": 1226763021,
                 "rolloutPercentage": 100
             }
         }
@@ -230346,7 +230376,7 @@
                 "playerMinLevel": 1,
                 "transporterMaxEnergy": 10000,
                 "energySkuId": "hometransport.1",
-                "transporterEnergyGainPerHour": 420
+                "transporterEnergyGainPerHour": 60
             }
         }
     },
@@ -496490,8 +496520,8 @@
                 "weightStdDev": 0.0375,
                 "familyId": "FAMILY_WISHIWASHI",
                 "kmBuddyDistance": 1.0,
-                "modelHeight": 1.0,
-                "modelScaleV2": 1.0,
+                "modelHeight": 0.4,
+                "modelScaleV2": 1.6,
                 "buddyOffsetMale": [
                     0.0,
                     0.0,
@@ -496503,6 +496533,11 @@
                     0.0
                 ],
                 "buddyScale": 19.0,
+                "buddyPortraitOffset": [
+                    0.0,
+                    0.0,
+                    -100.0
+                ],
                 "thirdMove": {
                     "stardustToUnlock": 75000,
                     "candyToUnlock": 75
@@ -496511,7 +496546,26 @@
                 "isDeployable": true,
                 "isTradable": true,
                 "buddyGroupNumber": 1,
-                "ibfc": {},
+                "buddyPortraitRotation": [
+                    0.0,
+                    -70.0,
+                    0.0
+                ],
+                "ibfc": {
+                    "combatEnable": true,
+                    "defaultForm": "WISHIWASHI_SOLO",
+                    "alternateForm": "WISHIWASHI_SCHOOL",
+                    "defaultToAlternateIbfcSettings": {
+                        "animationDurationTurns": 5,
+                        "animationPlayPoint": "BEFORE_CM_ATTACKER",
+                        "ibfcVfxKey": "DEFAULT_TO_ALTERNATE"
+                    },
+                    "alternateToDefaultIbfcSettings": {
+                        "animationDurationTurns": 5,
+                        "animationPlayPoint": "BEFORE_CM_ATTACKER",
+                        "ibfcVfxKey": "ALTERNATE_TO_DEFAULT"
+                    }
+                },
                 "breadTierGroup": "GROUP_3"
             }
         }
@@ -496524,7 +496578,7 @@
                 "pokemonId": "WISHIWASHI",
                 "type": "POKEMON_TYPE_WATER",
                 "camera": {
-                    "cylinderRadiusM": 5.0,
+                    "cylinderRadiusM": 4.5,
                     "cylinderHeightM": 5.0,
                     "cylinderGroundM": 0.7
                 },
@@ -496538,7 +496592,7 @@
                     "dodgeProbability": 0.15,
                     "dodgeDurationS": 1.0,
                     "dodgeDistance": 0.5,
-                    "cameraDistance": 10.0,
+                    "cameraDistance": 6.0,
                     "minPokemonActionFrequencyS": 0.2,
                     "maxPokemonActionFrequencyS": 1.6
                 },
@@ -496563,21 +496617,20 @@
                 "weightStdDev": 9.825,
                 "familyId": "FAMILY_WISHIWASHI",
                 "kmBuddyDistance": 1.0,
-                "buddySize": "BUDDY_BIG",
-                "modelHeight": 1.0,
-                "modelScaleV2": 1.0,
+                "modelHeight": 3.0,
+                "modelScaleV2": 0.455,
                 "form": "WISHIWASHI_SCHOOL",
                 "buddyOffsetMale": [
-                    25.0,
-                    -50.0,
-                    -40.0
+                    0.0,
+                    0.0,
+                    0.0
                 ],
                 "buddyOffsetFemale": [
-                    25.0,
-                    -50.0,
-                    -40.0
+                    0.0,
+                    0.0,
+                    0.0
                 ],
-                "buddyScale": 10.0,
+                "buddyScale": 20.0,
                 "thirdMove": {
                     "stardustToUnlock": 75000,
                     "candyToUnlock": 75
@@ -496585,7 +496638,18 @@
                 "isTransferable": true,
                 "isDeployable": true,
                 "isTradable": true,
+                "combatOpponentFocusCameraAngle": [
+                    1.0,
+                    -0.9,
+                    0.0
+                ],
+                "combatPlayerFocusCameraAngle": [
+                    -4.0,
+                    -0.9,
+                    0.8
+                ],
                 "buddyGroupNumber": 3,
+                "raidBossDistanceOffset": 10.0,
                 "ibfc": {},
                 "breadTierGroup": "GROUP_3"
             }
@@ -496638,8 +496702,8 @@
                 "weightStdDev": 0.0375,
                 "familyId": "FAMILY_WISHIWASHI",
                 "kmBuddyDistance": 1.0,
-                "modelHeight": 1.0,
-                "modelScaleV2": 1.0,
+                "modelHeight": 0.4,
+                "modelScaleV2": 1.6,
                 "form": "WISHIWASHI_SOLO",
                 "buddyOffsetMale": [
                     0.0,
@@ -496652,6 +496716,11 @@
                     0.0
                 ],
                 "buddyScale": 19.0,
+                "buddyPortraitOffset": [
+                    0.0,
+                    0.0,
+                    -100.0
+                ],
                 "thirdMove": {
                     "stardustToUnlock": 75000,
                     "candyToUnlock": 75
@@ -496660,6 +496729,11 @@
                 "isDeployable": true,
                 "isTradable": true,
                 "buddyGroupNumber": 1,
+                "buddyPortraitRotation": [
+                    0.0,
+                    -70.0,
+                    0.0
+                ],
                 "ibfc": {},
                 "breadTierGroup": "GROUP_3"
             }
@@ -547018,7 +547092,7 @@
                 "movementId": "TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
                 "animationId": 5,
                 "pokemonType": "POKEMON_TYPE_FAIRY",
-                "power": 192.0,
+                "power": 160.0,
                 "accuracyChance": 1.0,
                 "criticalChance": 0.05,
                 "staminaLossScalar": 0.095,
@@ -555499,42 +555573,6 @@
         }
     },
     {
-        "templateId": "bundle.decembercd.20261211.1",
-        "data": {
-            "templateId": "bundle.decembercd.20261211.1",
-            "iapItemDisplay": {
-                "sku": "bundle.decembercd.20261211.1",
-                "category": "IAP_CATEGORY_BUNDLE",
-                "sortOrder": 1,
-                "sale": true,
-                "spriteId": "bundle.general4.small.1",
-                "title": "bundle.general4.small.1_title",
-                "skuEnableTime": "2026-12-11T12:00:00",
-                "skuDisableTime": "2026-12-13T23:59:59",
-                "skuEnableTimeUtcMs": "1796990400000",
-                "skuDisableTimeUtcMs": "1797206399000"
-            }
-        }
-    },
-    {
-        "templateId": "bundle.decembercd.20261211.2",
-        "data": {
-            "templateId": "bundle.decembercd.20261211.2",
-            "iapItemDisplay": {
-                "sku": "bundle.decembercd.20261211.2",
-                "category": "IAP_CATEGORY_BUNDLE",
-                "sortOrder": 2,
-                "sale": true,
-                "spriteId": "bundle.general1.medium.1",
-                "title": "bundle.general1.medium.1_title",
-                "skuEnableTime": "2026-12-11T12:00:00",
-                "skuDisableTime": "2026-12-13T23:59:59",
-                "skuEnableTimeUtcMs": "1796990400000",
-                "skuDisableTimeUtcMs": "1797206399000"
-            }
-        }
-    },
-    {
         "templateId": "bundle.decroutes2023.1",
         "data": {
             "templateId": "bundle.decroutes2023.1",
@@ -558779,25 +558817,6 @@
                 "skuEnableTimeUtcMs": "1552550400000",
                 "skuDisableTimeUtcMs": "1795280400000",
                 "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ff0183154_PGO_MCS_CD_KeyArt_Pawniard_v2_1024x576_nologo.jpg",
-                "useEnvironmentPrefix": true
-            }
-        }
-    },
-    {
-        "templateId": "general2.ticket.5",
-        "data": {
-            "templateId": "general2.ticket.5",
-            "iapItemDisplay": {
-                "sku": "pgorelease.general2.ticket.5",
-                "category": "IAP_CATEGORY_GLOBAL_EVENT_TICKET",
-                "sortOrder": 2,
-                "spriteId": "general1.ticket.2",
-                "title": "general1.ticket_CD_Dec2026_title",
-                "skuEnableTime": "2025-12-10T10:00:00",
-                "skuDisableTime": "2026-12-14T09:00:00",
-                "skuEnableTimeUtcMs": "1765360800000",
-                "skuDisableTimeUtcMs": "1797238800000",
-                "imageUrl": "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2F31e2d68a_PGO-MCS_CD_December_Recap_2026_v5-1024x576.jpg",
                 "useEnvironmentPrefix": true
             }
         }
