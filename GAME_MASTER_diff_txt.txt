@@ -1,2415 +1,4284 @@
---- GAME_MASTER_old.txt	2026-12-16 08:53:48.585133145 +0100
-+++ GAME_MASTER.txt	2026-12-18 09:13:10.833320125 +0100
-@@ -97626,2090 +97626,43 @@
-   }
- }
- template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT"
-+  template_id: "V0618_MOVE_BITTER_BLADE"
-   data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT"
--    eventPassSettings {
--      prefix: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT"
--      pointsItemId: ITEM_EVENT_PASS_POINT_LIVE_OPS_02
--      trackConditions {
--        track: FREE
--        trackTitleKey: "season_pass_base_track_title_horizons_fall_2026"
--      }
--      trackConditions {
--        track: PREMIUM
--        badge: BADGE_EVENT_0263
--        trackTitleKey: "season_pass_premium_track_title_horizons_fall_2026"
--      }
--      expirationTime: "2026-12-14T20:00:00"
--      maxTierLevel: 60
--      additionalBonusTiersLevel: 31
--      eventPassDisplaySettings {
--        bonusBoxes {
--          text: "quest_catch_pokemon_singular"
--          iconType: SPAWN_UNKNOWN
--          quantity: 5
--        }
--        bonusBoxes {
--          text: "quest_hatch_egg_singular"
--          iconType: EGG
--          quantity: 40
--        }
--        bonusBoxes {
--          text: "quest_win_raid_singular"
--          iconType: RAID
--          quantity: 100
--        }
--        eventPassTrackUpgradeDescriptions {
--          passTrackUpgradeHeaderDescription: "live_ops_event_pass_2027_synapse_winter_track_unlock_description"
--          eventPassTrackToUpgradeTo: PREMIUM
--          trackUnlockSkuId: "pgorelease.december2_2026_deluxe_event_pass_track_unlock"
--          trackUnlockPlusPointsSkuId: "pgorelease.december2_2026_deluxe_event_pass_track_unlock_plus_points"
--          eventDurationKey: "live_ops_event_pass_2027_synapse_winter_event_duration"
--          upgradeDescriptionKey: "live_ops_event_pass_2027_synapse_winter_upgrade_description"
--          ranksToHighlightRewards: 8
--          ranksToHighlightRewards: 21
--          ranksToHighlightRewards: 30
--          detailsLinkKey: "live_ops_event_pass_2027_synapse_winter_details_link"
--          trackUnlockImageUrl: "https://storage.googleapis.com/prod-public-images/ic_eventpass_deluxe.png"
--          trackUnlockPlusPointsImageUrl: "https://storage.googleapis.com/prod-public-images/ic_eventpass_deluxe_plus.png"
--        }
--        eventPassTitleKey: "season_pass_base_track_title_horizons_fall_2026"
--        headerIconUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ff1297c70_PGO_S25_Logo_512x512.png"
--        premiumRewardBannerTop: "event_pass_premium_reward_banner_top_text"
--        premiumRewardBannerMiddle: "item_move_reroll_elite_special_attack_name"
--        premiumRewardBannerBottom: "event_pass_premium_reward_banner_bottom_text_bugoutbuddies2026"
--        premiumRewardBannerImageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ff1297c70_PGO_S25_Logo_512x512.png"
--        premiumRewardsDescription: "season_pass_premium_rewards_desc_monthly_no_disclaimer"
--        todayViewSection: SEASONAL_EVENT_PASS_SECTION
--        sectionDisplayPriority: 50
--        15: "pokemon_champions_2026_event_title"
--      }
--      gracePeriodEndTime: "2026-12-16T20:00:00"
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_10_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_10_FREE"
--    eventPassTierSettings {
--      rank: 10
--      track: FREE
--      minPointsRequired: 900
--      rewards {
--        type: PLAYER_ATTRIBUTE
--        playerAttribute {
--          key: "live_ops_event_pass_2027_synapse_winter_catch_candy_multiplier_free"
--          value: "2"
--          durationMins: 12120
--        }
--      }
--      bonusSettings {
--        eventName: "catch_candy_double"
--        bonusBoxes {
--          text: "catch_candy_double"
--          iconType: CANDY_GENERAL
--        }
--      }
--      activeBonusDisplaySettings {
--        eventName: "go_pass_cumulative_bonuses_header"
--        bonusBoxes {
--          text: "catch_candy_double"
--          iconType: CANDY_GENERAL
--        }
--        bonusBoxes {
--          text: "live_ops_event_pass_2027_synapse_winter_home_transfer_energy"
--          iconType: TIMER
--        }
--      }
--      isMilestoneRank: true
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_10_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_10_PREMIUM"
--    eventPassTierSettings {
--      rank: 10
--      track: PREMIUM
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_11_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_11_FREE"
--    eventPassTierSettings {
--      rank: 11
--      track: FREE
--      minPointsRequired: 1000
--      rewards {
--        type: CANDY
--        candy {
--          pokemonId: BAGON
--          amount: 15
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_11_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_11_PREMIUM"
--    eventPassTierSettings {
--      rank: 11
--      track: PREMIUM
--      rewards {
--        type: POKEMON_ENCOUNTER
--        pokemonEncounter {
--          pokemonId: BAGON
--          pokemonDisplay {
--            form: BAGON_NORMAL
--          }
--          isFeaturedPokemon: true
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_12_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_12_FREE"
--    eventPassTierSettings {
--      rank: 12
--      track: FREE
--      minPointsRequired: 1100
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_ULTRA_BALL
--          amount: 10
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_12_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_12_PREMIUM"
--    eventPassTierSettings {
--      rank: 12
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_ULTRA_BALL
--          amount: 20
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_13_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_13_FREE"
--    eventPassTierSettings {
--      rank: 13
--      track: FREE
--      minPointsRequired: 1200
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_HYPER_POTION
--          amount: 2
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_13_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_13_PREMIUM"
--    eventPassTierSettings {
--      rank: 13
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_MAX_POTION
--          amount: 1
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_14_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_14_FREE"
--    eventPassTierSettings {
--      rank: 14
--      track: FREE
--      minPointsRequired: 1300
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_REVIVE
--          amount: 5
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_14_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_14_PREMIUM"
--    eventPassTierSettings {
--      rank: 14
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_GOLDEN_RAZZ_BERRY
--          amount: 5
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_15_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_15_FREE"
--    eventPassTierSettings {
--      rank: 15
--      track: FREE
--      minPointsRequired: 1400
--      rewards {
--        type: POKEMON_ENCOUNTER
--        pokemonEncounter {
--          pokemonId: CHARMELEON
--          pokemonDisplay {
--            form: CHARMELEON_NORMAL
--          }
--          isFeaturedPokemon: true
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_15_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_15_PREMIUM"
--    eventPassTierSettings {
--      rank: 15
--      track: PREMIUM
--      rewards {
--        type: POKEMON_ENCOUNTER
--        pokemonEncounter {
--          pokemonId: CHARMELEON
--          pokemonDisplay {
--            form: CHARMELEON_NORMAL
--          }
--          isFeaturedPokemon: true
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_16_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_16_FREE"
--    eventPassTierSettings {
--      rank: 16
--      track: FREE
--      minPointsRequired: 1500
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_HYPER_POTION
--          amount: 5
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_16_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_16_PREMIUM"
--    eventPassTierSettings {
--      rank: 16
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_XL_RARE_CANDY
--          amount: 1
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_17_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_17_FREE"
--    eventPassTierSettings {
--      rank: 17
--      track: FREE
--      minPointsRequired: 1600
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_MAX_POTION
--          amount: 1
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_17_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_17_PREMIUM"
--    eventPassTierSettings {
--      rank: 17
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_MOVE_REROLL_FAST_ATTACK
--          amount: 1
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_18_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_18_FREE"
--    eventPassTierSettings {
--      rank: 18
--      track: FREE
--      minPointsRequired: 1700
--      rewards {
--        type: STARDUST
--        stardust: 1000
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_18_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_18_PREMIUM"
--    eventPassTierSettings {
--      rank: 18
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_GOLDEN_RAZZ_BERRY
--          amount: 5
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_19_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_19_FREE"
--    eventPassTierSettings {
--      rank: 19
--      track: FREE
--      minPointsRequired: 1800
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_GOLDEN_RAZZ_BERRY
--          amount: 5
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_19_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_19_PREMIUM"
--    eventPassTierSettings {
--      rank: 19
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_XL_RARE_CANDY
--          amount: 1
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_1_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_1_FREE"
--    eventPassTierSettings {
--      rank: 1
--      track: FREE
--      rewards {
--        type: PLAYER_ATTRIBUTE
--        playerAttribute {
--          key: "live_ops_event_pass_2027_synapse_winter_home_transfer_energy_per_hour_free"
--          value: "7"
--          durationMins: 12120
--        }
--      }
--      bonusSettings {
--        eventName: "home_transporter_energy"
--        bonusBoxes {
--          text: "live_ops_event_pass_2027_synapse_winter_home_transfer_energy"
--          iconType: TIMER
--        }
--      }
--      activeBonusDisplaySettings {
--        eventName: "go_pass_cumulative_bonuses_header"
--        bonusBoxes {
--          text: "live_ops_event_pass_2027_synapse_winter_home_transfer_energy"
--          iconType: TIMER
--        }
--      }
--      isMilestoneRank: true
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_1_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_1_PREMIUM"
--    eventPassTierSettings {
--      rank: 1
--      track: PREMIUM
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_20_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_20_FREE"
--    eventPassTierSettings {
--      rank: 20
--      track: FREE
--      minPointsRequired: 1900
--      rewards {
--        type: PLAYER_ATTRIBUTE
--        playerAttribute {
--          key: "live_ops_event_pass_2027_synapse_winter_raid_xp_flat_bonus_free"
--          value: "3000"
--          durationMins: 12120
--        }
--      }
--      bonusSettings {
--        eventName: "bonus_3000_raid_xp"
--        bonusBoxes {
--          text: "bonus_3000_raid_xp"
--          iconType: RAID
--        }
--      }
--      activeBonusDisplaySettings {
--        eventName: "go_pass_cumulative_bonuses_header"
--        bonusBoxes {
--          text: "bonus_3000_raid_xp"
--          iconType: RAID
--        }
--        bonusBoxes {
--          text: "catch_candy_double"
--          iconType: CANDY_GENERAL
--        }
--        bonusBoxes {
--          text: "live_ops_event_pass_2027_synapse_winter_home_transfer_energy"
--          iconType: TIMER
--        }
--      }
--      isMilestoneRank: true
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_20_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_20_PREMIUM"
--    eventPassTierSettings {
--      rank: 20
--      track: PREMIUM
--      rewards {
--        type: PLAYER_ATTRIBUTE
--        playerAttribute {
--          key: "live_ops_event_pass_2027_synapse_winter_daily_free_raid_passes_paid"
--          value: "2"
--          durationMins: 12120
--        }
--      }
--      bonusSettings {
--        eventName: "bonus_two_free_raid_passes"
--        bonusBoxes {
--          text: "bonus_two_free_raid_passes"
--          iconType: RAID
--        }
--      }
--      activeBonusDisplaySettings {
--        eventName: "go_pass_cumulative_bonuses_header"
--        bonusBoxes {
--          text: "bonus_two_free_raid_passes"
--          iconType: RAID
--        }
--        bonusBoxes {
--          text: "bonus_3000_raid_xp"
--          iconType: RAID
--        }
--        bonusBoxes {
--          text: "catch_candy_double"
--          iconType: CANDY_GENERAL
--        }
--        bonusBoxes {
--          text: "live_ops_event_pass_2027_synapse_winter_home_transfer_energy"
--          iconType: TIMER
--        }
--      }
--      isMilestoneRank: true
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_21_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_21_FREE"
--    eventPassTierSettings {
--      rank: 21
--      track: FREE
--      minPointsRequired: 2000
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_MAX_REVIVE
--          amount: 3
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_21_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_21_PREMIUM"
--    eventPassTierSettings {
--      rank: 21
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_PAID_RAID_TICKET
--          amount: 1
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_22_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_22_FREE"
--    eventPassTierSettings {
--      rank: 22
--      track: FREE
--      minPointsRequired: 2100
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_GOLDEN_RAZZ_BERRY
--          amount: 5
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_22_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_22_PREMIUM"
--    eventPassTierSettings {
--      rank: 22
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_GOLDEN_PINAP_BERRY
--          amount: 5
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_23_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_23_FREE"
--    eventPassTierSettings {
--      rank: 23
--      track: FREE
--      minPointsRequired: 2200
--      rewards {
--        type: POKEMON_ENCOUNTER
--        pokemonEncounter {
--          pokemonId: ABSOL
--          pokemonDisplay {
--            form: ABSOL_NORMAL
--          }
--          isFeaturedPokemon: true
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_23_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_23_PREMIUM"
--    eventPassTierSettings {
--      rank: 23
--      track: PREMIUM
--      rewards {
--        type: POKEMON_ENCOUNTER
--        pokemonEncounter {
--          pokemonId: ABSOL
--          pokemonDisplay {
--            form: ABSOL_NORMAL
--          }
--          isFeaturedPokemon: true
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_24_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_24_FREE"
--    eventPassTierSettings {
--      rank: 24
--      track: FREE
--      minPointsRequired: 2300
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_GOLDEN_RAZZ_BERRY
--          amount: 5
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_24_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_24_PREMIUM"
--    eventPassTierSettings {
--      rank: 24
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_GOLDEN_PINAP_BERRY
--          amount: 5
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_25_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_25_FREE"
--    eventPassTierSettings {
--      rank: 25
--      track: FREE
--      minPointsRequired: 2400
--      rewards {
--        type: CANDY
--        candy {
--          pokemonId: GIBLE
--          amount: 15
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_25_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_25_PREMIUM"
--    eventPassTierSettings {
--      rank: 25
--      track: PREMIUM
--      rewards {
--        type: POKEMON_ENCOUNTER
--        pokemonEncounter {
--          pokemonId: GIBLE
--          pokemonDisplay {
--            form: GIBLE_NORMAL
--          }
--          isFeaturedPokemon: true
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_26_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_26_FREE"
--    eventPassTierSettings {
--      rank: 26
--      track: FREE
--      minPointsRequired: 2500
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_MAX_POTION
--          amount: 3
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_26_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_26_PREMIUM"
--    eventPassTierSettings {
--      rank: 26
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_MAX_POTION
--          amount: 3
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_27_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_27_FREE"
--    eventPassTierSettings {
--      rank: 27
--      track: FREE
--      minPointsRequired: 2600
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_GOLDEN_PINAP_BERRY
--          amount: 5
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_27_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_27_PREMIUM"
--    eventPassTierSettings {
--      rank: 27
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_MOVE_REROLL_SPECIAL_ATTACK
--          amount: 1
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_28_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_28_FREE"
--    eventPassTierSettings {
--      rank: 28
--      track: FREE
--      minPointsRequired: 2700
--      rewards {
--        type: POKEMON_ENCOUNTER
--        pokemonEncounter {
--          pokemonId: INCINEROAR
--          pokemonDisplay {
--            form: INCINEROAR_NORMAL
--          }
--          isFeaturedPokemon: true
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_28_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_28_PREMIUM"
--    eventPassTierSettings {
--      rank: 28
--      track: PREMIUM
--      rewards {
--        type: POKEMON_ENCOUNTER
--        pokemonEncounter {
--          pokemonId: INCINEROAR
--          pokemonDisplay {
--            form: INCINEROAR_NORMAL
--          }
--          isFeaturedPokemon: true
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_29_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_29_FREE"
--    eventPassTierSettings {
--      rank: 29
--      track: FREE
--      minPointsRequired: 2800
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_GOLDEN_PINAP_BERRY
--          amount: 10
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_29_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_29_PREMIUM"
--    eventPassTierSettings {
--      rank: 29
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_PAID_RAID_TICKET
--          amount: 1
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_2_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_2_FREE"
--    eventPassTierSettings {
--      rank: 2
--      track: FREE
--      minPointsRequired: 100
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_REVIVE
--          amount: 2
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_2_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_2_PREMIUM"
--    eventPassTierSettings {
--      rank: 2
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_REVIVE
--          amount: 5
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_30_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_30_FREE"
--    eventPassTierSettings {
--      rank: 30
--      track: FREE
--      minPointsRequired: 2900
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_PAID_RAID_TICKET
--          amount: 1
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_30_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_30_PREMIUM"
--    eventPassTierSettings {
--      rank: 30
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_MOVE_REROLL_ELITE_SPECIAL_ATTACK
--          amount: 1
--        }
--      }
--      isMilestoneRank: true
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_31_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_31_FREE"
--    eventPassTierSettings {
--      rank: 31
--      track: FREE
--      minPointsRequired: 3000
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_31_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_31_PREMIUM"
--    eventPassTierSettings {
--      rank: 31
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_32_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_32_FREE"
--    eventPassTierSettings {
--      rank: 32
--      track: FREE
--      minPointsRequired: 3100
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_32_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_32_PREMIUM"
--    eventPassTierSettings {
--      rank: 32
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_33_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_33_FREE"
--    eventPassTierSettings {
--      rank: 33
--      track: FREE
--      minPointsRequired: 3200
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_33_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_33_PREMIUM"
--    eventPassTierSettings {
--      rank: 33
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_34_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_34_FREE"
--    eventPassTierSettings {
--      rank: 34
--      track: FREE
--      minPointsRequired: 3300
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_34_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_34_PREMIUM"
--    eventPassTierSettings {
--      rank: 34
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_35_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_35_FREE"
--    eventPassTierSettings {
--      rank: 35
--      track: FREE
--      minPointsRequired: 3400
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_35_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_35_PREMIUM"
--    eventPassTierSettings {
--      rank: 35
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_36_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_36_FREE"
--    eventPassTierSettings {
--      rank: 36
--      track: FREE
--      minPointsRequired: 3500
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_36_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_36_PREMIUM"
--    eventPassTierSettings {
--      rank: 36
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_37_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_37_FREE"
--    eventPassTierSettings {
--      rank: 37
--      track: FREE
--      minPointsRequired: 3600
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_37_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_37_PREMIUM"
--    eventPassTierSettings {
--      rank: 37
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_38_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_38_FREE"
--    eventPassTierSettings {
--      rank: 38
--      track: FREE
--      minPointsRequired: 3700
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_38_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_38_PREMIUM"
--    eventPassTierSettings {
--      rank: 38
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_39_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_39_FREE"
--    eventPassTierSettings {
--      rank: 39
--      track: FREE
--      minPointsRequired: 3800
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_39_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_39_PREMIUM"
--    eventPassTierSettings {
--      rank: 39
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_3_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_3_FREE"
--    eventPassTierSettings {
--      rank: 3
--      track: FREE
--      minPointsRequired: 200
--      rewards {
--        type: STARDUST
--        stardust: 500
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_3_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_3_PREMIUM"
--    eventPassTierSettings {
--      rank: 3
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 1500
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_40_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_40_FREE"
--    eventPassTierSettings {
--      rank: 40
--      track: FREE
--      minPointsRequired: 3900
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_40_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_40_PREMIUM"
--    eventPassTierSettings {
--      rank: 40
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_41_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_41_FREE"
--    eventPassTierSettings {
--      rank: 41
--      track: FREE
--      minPointsRequired: 4000
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_41_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_41_PREMIUM"
--    eventPassTierSettings {
--      rank: 41
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_42_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_42_FREE"
--    eventPassTierSettings {
--      rank: 42
--      track: FREE
--      minPointsRequired: 4100
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_42_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_42_PREMIUM"
--    eventPassTierSettings {
--      rank: 42
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_43_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_43_FREE"
--    eventPassTierSettings {
--      rank: 43
--      track: FREE
--      minPointsRequired: 4200
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_43_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_43_PREMIUM"
--    eventPassTierSettings {
--      rank: 43
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_44_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_44_FREE"
--    eventPassTierSettings {
--      rank: 44
--      track: FREE
--      minPointsRequired: 4300
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_44_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_44_PREMIUM"
--    eventPassTierSettings {
--      rank: 44
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_45_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_45_FREE"
--    eventPassTierSettings {
--      rank: 45
--      track: FREE
--      minPointsRequired: 4400
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_45_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_45_PREMIUM"
--    eventPassTierSettings {
--      rank: 45
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_46_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_46_FREE"
--    eventPassTierSettings {
--      rank: 46
--      track: FREE
--      minPointsRequired: 4500
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_46_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_46_PREMIUM"
--    eventPassTierSettings {
--      rank: 46
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_47_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_47_FREE"
--    eventPassTierSettings {
--      rank: 47
--      track: FREE
--      minPointsRequired: 4600
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_47_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_47_PREMIUM"
--    eventPassTierSettings {
--      rank: 47
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_48_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_48_FREE"
--    eventPassTierSettings {
--      rank: 48
--      track: FREE
--      minPointsRequired: 4700
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_48_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_48_PREMIUM"
--    eventPassTierSettings {
--      rank: 48
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_49_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_49_FREE"
--    eventPassTierSettings {
--      rank: 49
--      track: FREE
--      minPointsRequired: 4800
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_49_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_49_PREMIUM"
--    eventPassTierSettings {
--      rank: 49
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_4_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_4_FREE"
--    eventPassTierSettings {
--      rank: 4
--      track: FREE
--      minPointsRequired: 300
--      rewards {
--        type: CANDY
--        candy {
--          pokemonId: STARLY
--          amount: 15
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_4_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_4_PREMIUM"
--    eventPassTierSettings {
--      rank: 4
--      track: PREMIUM
--      rewards {
--        type: POKEMON_ENCOUNTER
--        pokemonEncounter {
--          pokemonId: STARLY
--          pokemonDisplay {
--            form: STARLY_NORMAL
--          }
--          isFeaturedPokemon: true
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_50_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_50_FREE"
--    eventPassTierSettings {
--      rank: 50
--      track: FREE
--      minPointsRequired: 4900
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_50_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_50_PREMIUM"
--    eventPassTierSettings {
--      rank: 50
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_51_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_51_FREE"
--    eventPassTierSettings {
--      rank: 51
--      track: FREE
--      minPointsRequired: 5000
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_51_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_51_PREMIUM"
--    eventPassTierSettings {
--      rank: 51
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_52_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_52_FREE"
--    eventPassTierSettings {
--      rank: 52
--      track: FREE
--      minPointsRequired: 5100
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_52_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_52_PREMIUM"
--    eventPassTierSettings {
--      rank: 52
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_53_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_53_FREE"
--    eventPassTierSettings {
--      rank: 53
--      track: FREE
--      minPointsRequired: 5200
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_53_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_53_PREMIUM"
--    eventPassTierSettings {
--      rank: 53
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_54_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_54_FREE"
--    eventPassTierSettings {
--      rank: 54
--      track: FREE
--      minPointsRequired: 5300
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_54_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_54_PREMIUM"
--    eventPassTierSettings {
--      rank: 54
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_55_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_55_FREE"
--    eventPassTierSettings {
--      rank: 55
--      track: FREE
--      minPointsRequired: 5400
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_55_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_55_PREMIUM"
--    eventPassTierSettings {
--      rank: 55
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_56_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_56_FREE"
--    eventPassTierSettings {
--      rank: 56
--      track: FREE
--      minPointsRequired: 5500
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_56_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_56_PREMIUM"
--    eventPassTierSettings {
--      rank: 56
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_57_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_57_FREE"
--    eventPassTierSettings {
--      rank: 57
--      track: FREE
--      minPointsRequired: 5600
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_57_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_57_PREMIUM"
--    eventPassTierSettings {
--      rank: 57
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_58_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_58_FREE"
--    eventPassTierSettings {
--      rank: 58
--      track: FREE
--      minPointsRequired: 5700
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_58_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_58_PREMIUM"
--    eventPassTierSettings {
--      rank: 58
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_59_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_59_FREE"
--    eventPassTierSettings {
--      rank: 59
--      track: FREE
--      minPointsRequired: 5800
--      rewards {
--        type: STARDUST
--        stardust: 50
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_59_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_59_PREMIUM"
--    eventPassTierSettings {
--      rank: 59
--      track: PREMIUM
--      rewards {
--        type: STARDUST
--        stardust: 100
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_5_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_5_FREE"
--    eventPassTierSettings {
--      rank: 5
--      track: FREE
--      minPointsRequired: 400
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_HYPER_POTION
--          amount: 2
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_5_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_5_PREMIUM"
--    eventPassTierSettings {
--      rank: 5
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_MOVE_REROLL_SPECIAL_ATTACK
--          amount: 1
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_60_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_60_FREE"
--    eventPassTierSettings {
--      rank: 60
--      track: FREE
--      minPointsRequired: 5900
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_MAX_POTION
--          amount: 3
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_60_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_60_PREMIUM"
--    eventPassTierSettings {
--      rank: 60
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_MAX_REVIVE
--          amount: 3
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_6_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_6_FREE"
--    eventPassTierSettings {
--      rank: 6
--      track: FREE
--      minPointsRequired: 500
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_GREAT_BALL
--          amount: 10
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_6_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_6_PREMIUM"
--    eventPassTierSettings {
--      rank: 6
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_GREAT_BALL
--          amount: 20
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_7_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_7_FREE"
--    eventPassTierSettings {
--      rank: 7
--      track: FREE
--      minPointsRequired: 600
--      rewards {
--        type: POKEMON_ENCOUNTER
--        pokemonEncounter {
--          pokemonId: WIMPOD
--          pokemonDisplay {
--            form: WIMPOD_NORMAL
--          }
--          isFeaturedPokemon: true
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_7_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_7_PREMIUM"
--    eventPassTierSettings {
--      rank: 7
--      track: PREMIUM
--      rewards {
--        type: POKEMON_ENCOUNTER
--        pokemonEncounter {
--          pokemonId: WIMPOD
--          pokemonDisplay {
--            form: WIMPOD_NORMAL
--          }
--          isFeaturedPokemon: true
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_8_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_8_FREE"
--    eventPassTierSettings {
--      rank: 8
--      track: FREE
--      minPointsRequired: 700
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_HYPER_POTION
--          amount: 5
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_8_PREMIUM"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_8_PREMIUM"
--    eventPassTierSettings {
--      rank: 8
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_ULTRA_BALL
--          amount: 7
--        }
--      }
--    }
--  }
--}
--template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_9_FREE"
--  data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_9_FREE"
--    eventPassTierSettings {
--      rank: 9
--      track: FREE
--      minPointsRequired: 800
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_ULTRA_BALL
--          amount: 7
--        }
--      }
-+    template_id: "V0618_MOVE_BITTER_BLADE"
-+    moveSettings {
-+      movementId: 618
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_FIRE
-+      power: 75
-+      accuracyChance: 1
-+      staminaLossScalar: 0.01
-+      trainerLevelMax: 100
-+      vfxName: "bitter_blade"
-+      durationMs: 2000
-+      damageWindowStartMs: 1800
-+      damageWindowEndMs: 2400
-+      energyDelta: -33
-     }
-   }
- }
- template {
--  template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_9_PREMIUM"
-+  template_id: "V0617_MOVE_ARMOR_CANNON"
-   data {
--    template_id: "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_9_PREMIUM"
--    eventPassTierSettings {
--      rank: 9
--      track: PREMIUM
--      rewards {
--        type: ITEM
--        item {
--          item: ITEM_PAID_RAID_TICKET
--          amount: 1
--        }
--      }
-+    template_id: "V0617_MOVE_ARMOR_CANNON"
-+    moveSettings {
-+      movementId: 617
-+      animationId: 5
-+      pokemonType: POKEMON_TYPE_FIRE
-+      power: 160
-+      accuracyChance: 1
-+      staminaLossScalar: 0.01
-+      trainerLevelMin: 1
-+      trainerLevelMax: 100
-+      vfxName: "armor_cannon"
-+      durationMs: 1500
-+      damageWindowStartMs: 1500
-+      damageWindowEndMs: 1500
-+      energyDelta: -100
-     }
-   }
- }
-@@ -177064,6 +175017,8 @@
+--- GAME_MASTER_old.txt	2026-12-18 09:13:10.833320125 +0100
++++ GAME_MASTER.txt	2026-12-19 10:36:36.634059182 +0100
+@@ -48865,7 +48865,7 @@
+       rvnVersion: 1
+       maxPlayersPerBreadDoughLobby: 100
+       maxRemotePlayersPerBreadDoughLobby: 100
+-      maxRemoteBreadBattlePassesAllowed: 10
++      maxRemoteBreadBattlePassesAllowed: 20
+       maxNumFriendInvitesToBreadDoughLobbyPerAction: 10
+       fetchProfileFromSocialEnabled: true
+       maxPlayersToPrepareBreadDoughLobby: 98
+@@ -175017,7 +175017,6 @@
      itemExpirationSettings {
        item: ITEM_EVENT_PASS_POINT_LIVE_OPS_04
        expirationTime: "2027-01-13T20:00:00"
-+      emergencyExpirationEnabled: true
-+      emergencyExpirationTime: "2027-01-15T20:00:00"
+-      emergencyExpirationEnabled: true
+       emergencyExpirationTime: "2027-01-15T20:00:00"
+     }
+   }
+@@ -210314,7 +210313,7 @@
+     template_id: "REMOTE_RAID_LIMIT_SETTINGS"
+     squashSettings {
+       enabled: true
+-      dailySquashLimit: 10
++      dailySquashLimit: 20
      }
    }
  }
-@@ -189400,12 +187355,54 @@
-   }
- }
- template {
--  template_id: "ML_PERSONALIZED_RESEARCH_FEATURE_GATE"
-+  template_id: "ITEM_EVENT_TICKET_S25_2026_07"
-   data {
--    template_id: "ML_PERSONALIZED_RESEARCH_FEATURE_GATE"
--    featureGate {
--      status: 1
--      rolloutPercentage: 100
-+    template_id: "ITEM_EVENT_TICKET_S25_2026_07"
-+    itemSettings {
-+      itemId: ITEM_EVENT_TICKET_S25_2026_07
-+      itemType: ITEM_TYPE_GLOBAL_EVENT_TICKET
-+      category: ITEM_CATEGORY_GLOBAL_EVENT_TICKET
-+      globalEventTicket {
-+        eventStartTime: "2027-01-16T14:00:00"
-+        eventEndTime: "2027-01-16T17:00:00"
-+        itemBagDescriptionKey: "charcadet_cd_2027_ticket_details"
-+        giftable: true
-+        giftItem: ITEM_EVENT_TICKET_S25_2026_07_TO_GIFT
-+        cnnkfighcfj: "community_day_charcadet_event_name"
-+        eventBannerUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa3c44524_PGO_MCS_CD_KeyArt_Charcadet_v1_1024x576-nologo.jpg"
-+        displayV2Enabled: true
-+        backgroundImageUrl: "https://storage.googleapis.com/prod-public-images/pink-ticket-generic1024x512.jpg"
-+        textRewardsKey: "charcadet_cd_2027_ticket_rewards"
-+        iconRewards {
-+          type: POKEMON_ENCOUNTER
-+          pokemonEncounter {
-+            pokemonId: CERULEDGE
-+            pokemonDisplay {
-+              form: CERULEDGE_NORMAL
-+            }
+@@ -456121,6 +456120,193 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_FIGHTING
 +          }
 +        }
-+        iconRewards {
-+          type: ITEM
-+          item {
-+            item: ITEM_LUCKY_EGG
-+            amount: 1
-+          }
-+        }
-+        iconRewards {
-+          type: ITEM
-+          item {
-+            item: ITEM_XL_RARE_CANDY
-+            amount: 1
-+          }
-+        }
-+        detailsLinkKey: "charcadet_website_link"
-+        clientEventStartTimeUtcMs: 1800108000000
-+        clientEventEndTimeUtcMs: 1800118800000
-+        27: "general1.ticket.2"
 +      }
-+      nameOverride: "charcadet_cd_2027_ticket_title"
-+      descriptionOverride: "charcadet_cd_2027_ticket_description"
-     }
-   }
- }
-@@ -458935,6 +456932,7 @@
-       pokemonClass: POKEMON_CLASS_LEGENDARY
-       pokedexHeightM: 2.3
-       pokedexWeightKg: 100.5
-+      parentPokemonId: TYPE_NULL
-       heightStdDev: 0.2875
-       weightStdDev: 12.5625
-       familyId: FAMILY_TYPE_NULL
-@@ -510324,57 +508322,89 @@
-   }
- }
- template {
--  template_id: "december2_2026_deluxe_event_pass_track_unlock"
-+  template_id: "ITEM_EVENT_TICKET_S25_2026_05"
-   data {
--    template_id: "december2_2026_deluxe_event_pass_track_unlock"
--    iapItemDisplay {
--      sku: "pgorelease.december2_2026_deluxe_event_pass_track_unlock"
--      sortOrder: 1
--      title: "season_pass_premium_track_title_horizons_fall_2026"
--      description: "deluxe_event_pass_track_unlock_description"
--      skuEnableTime: "2026-09-01T00:00:00"
--      skuDisableTime: "2026-12-14T20:00:00"
--      skuEnableTimeUtcMs: 1788220800000
--      skuDisableTimeUtcMs: 1797278400000
--      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg"
--      useEnvironmentPrefix: true
-+    template_id: "ITEM_EVENT_TICKET_S25_2026_05"
-+    itemSettings {
-+      itemId: ITEM_EVENT_TICKET_S25_2026_05
-+      itemType: ITEM_TYPE_GLOBAL_EVENT_TICKET
-+      category: ITEM_CATEGORY_GLOBAL_EVENT_TICKET
-+      globalEventTicket {
-+        eventStartTime: "2027-01-02T14:00:00"
-+        eventEndTime: "2027-01-02T17:00:00"
-+        itemBagDescriptionKey: "item_event_ticket_pink_details_CDC_Treecko27"
-+        giftable: true
-+        giftItem: ITEM_EVENT_TICKET_S25_2026_05_TO_GIFT
-+        cnnkfighcfj: "community_day_treecko_event_name_cdc"
-+        eventBannerUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ffc026f82_PGO_MCS_CD_Classic_KeyArt_Treecko_v1-1024x576.jpg"
-+        displayV2Enabled: true
-+        backgroundImageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Ffc026f82_PGO_MCS_CD_Classic_KeyArt_Treecko_v1-1024x576.jpg"
-+        textRewardsKey: "text_rewards_key_CDC_Treecko27"
-+        iconRewards {
-+          type: POKEMON_ENCOUNTER
-+          pokemonEncounter {
-+            pokemonId: SCEPTILE
-+            pokemonDisplay {
-+              form: SCEPTILE_NORMAL
-+            }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_FLYING
 +          }
 +        }
-+        iconRewards {
-+          type: ITEM
-+          item {
-+            item: ITEM_LUCKY_EGG
-+            amount: 1
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_POISON
 +          }
 +        }
-+        iconRewards {
-+          type: ITEM
-+          item {
-+            item: ITEM_XL_RARE_CANDY
-+            amount: 1
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_GROUND
 +          }
 +        }
-+        detailsLinkKey: "treecko_website_link"
-+        clientEventStartTimeUtcMs: 1798898400000
-+        clientEventEndTimeUtcMs: 1798909200000
-+        27: "general1.ticket.2"
 +      }
-+      ignoreInventorySpace: true
-+      nameOverride: "general1.ticket_CDC_Treecko27_title"
-+      descriptionOverride: "item_event_ticket_pink_desc_CDC_Treecko27"
-     }
-   }
- }
- template {
--  template_id: "december2_2026_deluxe_event_pass_track_unlock_plus_points"
-+  template_id: "COMBAT_V0618_MOVE_BITTER_BLADE"
-   data {
--    template_id: "december2_2026_deluxe_event_pass_track_unlock_plus_points"
--    iapItemDisplay {
--      sku: "pgorelease.december2_2026_deluxe_event_pass_track_unlock_plus_points"
--      sortOrder: 1
--      title: "season_pass_premium_track_plus_six_ranks_title_horizons_fall_2026"
--      description: "event_pass_plus_points_6_ranks_description"
--      skuEnableTime: "2026-09-01T00:00:00"
--      skuDisableTime: "2026-12-14T20:00:00"
--      skuEnableTimeUtcMs: 1788220800000
--      skuDisableTimeUtcMs: 1797278400000
--      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg"
--      useEnvironmentPrefix: true
-+    template_id: "COMBAT_V0618_MOVE_BITTER_BLADE"
-+    combat_move {
-+      uniqueId: 618
-+      type: POKEMON_TYPE_FIRE
-+      power: 60
-+      vfxName: "bitter_blade"
-+      energyDelta: -40
-+      buffs {
-+        attackerDefenseStatStageChange: 1
-+        buffActivationChance: 1
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
 +      }
-     }
-   }
- }
- template {
--  template_id: "december2_2026_deluxe_event_pass_track_unlock_redirect"
-+  template_id: "COMBAT_V0617_MOVE_ARMOR_CANNON"
-   data {
--    template_id: "december2_2026_deluxe_event_pass_track_unlock_redirect"
--    iapItemDisplay {
--      sku: "pgorelease.december2_2026_deluxe_event_pass_track_unlock_redirect"
--      category: IAP_CATEGORY_GLOBAL_EVENT_TICKET
--      sortOrder: 1
--      title: "season_pass_premium_track_title_horizons_fall_2026"
--      description: "deluxe_event_pass_track_unlock_description"
--      skuEnableTime: "2026-09-01T00:00:00"
--      skuDisableTime: "2026-12-14T20:00:00"
--      skuEnableTimeUtcMs: 1788220800000
--      skuDisableTimeUtcMs: 1797278400000
--      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fab78670e_PGO-MCS_Poke%CC%81mon_Champions_Collab_TICKET_v1-1024x576.jpg"
--      useEnvironmentPrefix: true
-+    template_id: "COMBAT_V0617_MOVE_ARMOR_CANNON"
-+    combat_move {
-+      uniqueId: 617
-+      type: POKEMON_TYPE_FIRE
-+      power: 90
-+      vfxName: "armor_cannon"
-+      energyDelta: -40
-+      buffs {
-+        attackerDefenseStatStageChange: -2
-+        buffActivationChance: 1
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
 +      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456185,6 +456371,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_BUG
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456249,6 +456621,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DARK
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456313,6 +456871,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_DRAGON
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456377,6 +457121,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ELECTRIC
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456441,6 +457371,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FAIRY
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456505,6 +457621,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIGHTING
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456569,6 +457871,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FIRE
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456633,6 +458121,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_FLYING
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456697,6 +458371,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GHOST
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456761,6 +458621,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GRASS
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456825,6 +458871,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_GROUND
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456889,6 +459121,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ICE
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -456954,6 +459372,193 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_NORMAL
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -457018,6 +459623,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_POISON
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -457082,6 +459873,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_PSYCHIC
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -457146,6 +460123,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_ROCK
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -457210,6 +460373,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_WATER
++        item: ITEM_MEMORY_SHARD_WATER
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_WATER
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_STEEL
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -457274,6 +460623,192 @@
+       isTransferable: true
+       isTradable: true
+       buddyGroupNumber: 2
++      formChange {
++        availableForm: SILVALLY_NORMAL
++        stardustCost: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_NORMAL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIGHTING
++        item: ITEM_MEMORY_SHARD_FIGHTING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_FIGHTING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FLYING
++        item: ITEM_MEMORY_SHARD_FLYING
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_FLYING
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_POISON
++        item: ITEM_MEMORY_SHARD_POISON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_POISON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GROUND
++        item: ITEM_MEMORY_SHARD_GROUND
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_GROUND
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ROCK
++        item: ITEM_MEMORY_SHARD_ROCK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_ROCK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_BUG
++        item: ITEM_MEMORY_SHARD_BUG
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_BUG
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GHOST
++        item: ITEM_MEMORY_SHARD_GHOST
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_GHOST
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_STEEL
++        item: ITEM_MEMORY_SHARD_STEEL
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_STEEL
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FIRE
++        item: ITEM_MEMORY_SHARD_FIRE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_FIRE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_GRASS
++        item: ITEM_MEMORY_SHARD_GRASS
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_GRASS
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ELECTRIC
++        item: ITEM_MEMORY_SHARD_ELECTRIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_ELECTRIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_PSYCHIC
++        item: ITEM_MEMORY_SHARD_PSYCHIC
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_PSYCHIC
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_ICE
++        item: ITEM_MEMORY_SHARD_ICE
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_ICE
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DRAGON
++        item: ITEM_MEMORY_SHARD_DRAGON
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_DRAGON
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_DARK
++        item: ITEM_MEMORY_SHARD_DARK
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_DARK
++          }
++        }
++      }
++      formChange {
++        availableForm: SILVALLY_FAIRY
++        item: ITEM_MEMORY_SHARD_FAIRY
++        itemCostCount: 3000
++        moveReassignment {
++          cinematicMoves {
++            existingMoves: MULTI_ATTACK_WATER
++            replacementMoves: MULTI_ATTACK_FAIRY
++          }
++        }
++      }
+       ibfc {
+       }
+       breadTierGroup: GROUP_4
+@@ -515443,7 +518978,564 @@
      }
    }
  }
-@@ -510399,16 +508429,14 @@
-       sku: "pgorelease.general1.ticket.5"
-       category: IAP_CATEGORY_GLOBAL_EVENT_TICKET
-       sortOrder: 2
--      hidden: true
--      spriteId: "general1.ticket.5"
--      title: "general1.ticket.5.ENTEI_SHADOW_RAID_DAY"
-+      spriteId: "general2.ticket.9"
-+      title: "general1.ticket.5_ArmoredMewtwoRaidDay"
-+      description: "item_event_ticket_gray_desc_ArmoredMewtwoRaidDay"
-       skuEnableTime: "2019-03-14T08:00:00"
--      skuDisableTime: "2026-05-02T17:00:00"
-+      skuDisableTime: "2026-12-19T23:59:00"
-       skuEnableTimeUtcMs: 1552550400000
--      skuDisableTimeUtcMs: 1777741200000
--      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fpgo-entei-shadow-raid-day-2026-nologo.jpg"
--      webstoreSkuId: "web-shadow-entei-raid-box-ultra"
--      webstoreSkuPriceE6: 4990000
-+      skuDisableTimeUtcMs: 1797724740000
-+      imageUrl: "https://asset-cdn-rel.nianticstatic.com/GameDesignAssets%2Fa4370ef9_PGO-MCS_Armored-Mewtwo-Clones_v3-1024x576.jpg"
-       useEnvironmentPrefix: true
-     }
-   }
-@@ -517397,7 +515425,25 @@
-     }
-   }
- }
--batch_id: 1797379700585
+-batch_id: 1797558833345
 +template {
-+  template_id: "bundle.armoredmewtwo.20261217.1"
++  template_id: "COMBAT_VNEXT_USE_NON_BLOCKING_PARAM_FOR_CINEMATICS"
 +  data {
-+    template_id: "bundle.armoredmewtwo.20261217.1"
-+    iapItemDisplay {
-+      sku: "pgorelease.bundle.armoredmewtwo.20261217.1"
-+      category: IAP_CATEGORY_BUNDLE
-+      sortOrder: 1
-+      spriteId: "bundle.general.premiumbox.small.1"
-+      title: "raiding_box"
-+      skuEnableTime: "2026-12-02T00:00:00"
-+      skuDisableTime: "2026-12-20T17:00:00"
-+      skuEnableTimeUtcMs: 1796169600000
-+      skuDisableTimeUtcMs: 1797786000000
-+      useEnvironmentPrefix: true
++    template_id: "COMBAT_VNEXT_USE_NON_BLOCKING_PARAM_FOR_CINEMATICS"
++    featureGate {
++      status: 1495767373
++      rolloutPercentage: 100
 +    }
 +  }
 +}
-+batch_id: 1797558833345
++template {
++  template_id: "IGNORE_DISPLAY_IBFC_STAT_MODIFIER_FEATURE_GATE"
++  data {
++    template_id: "IGNORE_DISPLAY_IBFC_STAT_MODIFIER_FEATURE_GATE"
++    featureGate {
++      status: 1199703899
++      rolloutPercentage: 100
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0597_MOVE_MULTI_ATTACK_NORMAL"
++  data {
++    template_id: "NON_COMBAT_V0597_MOVE_MULTI_ATTACK_NORMAL"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_NORMAL
++      cost {
++        candyCost: 5
++        stardustCost: 5000
++      }
++      bonusEffect {
++        8 {
++          1: 1
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0598_MOVE_MULTI_ATTACK_FIGHTING"
++  data {
++    template_id: "NON_COMBAT_V0598_MOVE_MULTI_ATTACK_FIGHTING"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_FIGHTING
++      cost {
++        candyCost: 5
++        4 {
++          1: 2312
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 2
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0599_MOVE_MULTI_ATTACK_FLYING"
++  data {
++    template_id: "NON_COMBAT_V0599_MOVE_MULTI_ATTACK_FLYING"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_FLYING
++      cost {
++        candyCost: 5
++        4 {
++          1: 2314
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 3
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0600_MOVE_MULTI_ATTACK_POISON"
++  data {
++    template_id: "NON_COMBAT_V0600_MOVE_MULTI_ATTACK_POISON"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_POISON
++      cost {
++        candyCost: 5
++        4 {
++          1: 2319
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 4
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0601_MOVE_MULTI_ATTACK_GROUND"
++  data {
++    template_id: "NON_COMBAT_V0601_MOVE_MULTI_ATTACK_GROUND"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_GROUND
++      cost {
++        candyCost: 5
++        4 {
++          1: 2317
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 5
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0602_MOVE_MULTI_ATTACK_ROCK"
++  data {
++    template_id: "NON_COMBAT_V0602_MOVE_MULTI_ATTACK_ROCK"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_ROCK
++      cost {
++        candyCost: 5
++        4 {
++          1: 2321
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 6
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0603_MOVE_MULTI_ATTACK_BUG"
++  data {
++    template_id: "NON_COMBAT_V0603_MOVE_MULTI_ATTACK_BUG"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_BUG
++      cost {
++        candyCost: 5
++        4 {
++          1: 2307
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 7
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0604_MOVE_MULTI_ATTACK_GHOST"
++  data {
++    template_id: "NON_COMBAT_V0604_MOVE_MULTI_ATTACK_GHOST"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_GHOST
++      cost {
++        candyCost: 5
++        4 {
++          1: 2315
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 8
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0605_MOVE_MULTI_ATTACK_STEEL"
++  data {
++    template_id: "NON_COMBAT_V0605_MOVE_MULTI_ATTACK_STEEL"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_STEEL
++      cost {
++        candyCost: 5
++        4 {
++          1: 2322
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 9
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0606_MOVE_MULTI_ATTACK_FIRE"
++  data {
++    template_id: "NON_COMBAT_V0606_MOVE_MULTI_ATTACK_FIRE"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_FIRE
++      cost {
++        candyCost: 5
++        4 {
++          1: 2313
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 10
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0607_MOVE_MULTI_ATTACK_WATER"
++  data {
++    template_id: "NON_COMBAT_V0607_MOVE_MULTI_ATTACK_WATER"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_WATER
++      cost {
++        candyCost: 5
++        4 {
++          1: 2323
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 11
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0608_MOVE_MULTI_ATTACK_GRASS"
++  data {
++    template_id: "NON_COMBAT_V0608_MOVE_MULTI_ATTACK_GRASS"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_GRASS
++      cost {
++        candyCost: 5
++        4 {
++          1: 2316
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 12
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0609_MOVE_MULTI_ATTACK_ELECTRIC"
++  data {
++    template_id: "NON_COMBAT_V0609_MOVE_MULTI_ATTACK_ELECTRIC"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_ELECTRIC
++      cost {
++        candyCost: 5
++        4 {
++          1: 2310
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 13
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0610_MOVE_MULTI_ATTACK_PSYCHIC"
++  data {
++    template_id: "NON_COMBAT_V0610_MOVE_MULTI_ATTACK_PSYCHIC"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_PSYCHIC
++      cost {
++        candyCost: 5
++        4 {
++          1: 2320
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 14
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0611_MOVE_MULTI_ATTACK_ICE"
++  data {
++    template_id: "NON_COMBAT_V0611_MOVE_MULTI_ATTACK_ICE"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_ICE
++      cost {
++        candyCost: 5
++        4 {
++          1: 2318
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 15
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0612_MOVE_MULTI_ATTACK_DRAGON"
++  data {
++    template_id: "NON_COMBAT_V0612_MOVE_MULTI_ATTACK_DRAGON"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_DRAGON
++      cost {
++        candyCost: 5
++        4 {
++          1: 2309
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 16
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0613_MOVE_MULTI_ATTACK_DARK"
++  data {
++    template_id: "NON_COMBAT_V0613_MOVE_MULTI_ATTACK_DARK"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_DARK
++      cost {
++        candyCost: 5
++        4 {
++          1: 2308
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 17
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++template {
++  template_id: "NON_COMBAT_V0614_MOVE_MULTI_ATTACK_FAIRY"
++  data {
++    template_id: "NON_COMBAT_V0614_MOVE_MULTI_ATTACK_FAIRY"
++    nonCombatMoveSettings {
++      uniqueId: MULTI_ATTACK_FAIRY
++      cost {
++        candyCost: 5
++        4 {
++          1: 2311
++          2: 50
++        }
++      }
++      bonusEffect {
++        8 {
++          1: 18
++        }
++      }
++      durationMs: 600000
++      bonusType: 12
++      enableMultiUse: true
++      enableNonCombatMove: true
++      innLobbyActivationSettings {
++        enableActivationInRaidLobby: true
++        enableActivationInMaxLobby: true
++        4: 1
++      }
++    }
++  }
++}
++batch_id: 1797653025703
  experiment_id: 11
  experiment_id: 21
  experiment_id: 101
-@@ -517418,7 +515464,6 @@
- experiment_id: 805
- experiment_id: 807
- experiment_id: 1205
--experiment_id: 1590
- experiment_id: 1699
- experiment_id: 1816
- experiment_id: 2297
-@@ -517433,11 +515478,14 @@
+@@ -515478,14 +519570,18 @@
  experiment_id: 3206
  experiment_id: 3216
  experiment_id: 3220
-+experiment_id: 3247
+-experiment_id: 3247
  experiment_id: 3595
--experiment_id: 3604
-+experiment_id: 3612
+-experiment_id: 3612
++experiment_id: 3616
  experiment_id: 3629
-+experiment_id: 3888
+ experiment_id: 3888
  experiment_id: 4240
  experiment_id: 4241
-+experiment_id: 4955
++experiment_id: 4948
++experiment_id: 4949
+ experiment_id: 4955
++experiment_id: 4956
++experiment_id: 4957
++experiment_id: 4958
  experiment_id: 4998
  experiment_id: 5160
  experiment_id: 5162
-@@ -517452,9 +515500,6 @@
- experiment_id: 7016
- experiment_id: 7019
- experiment_id: 7028
--experiment_id: 7056
--experiment_id: 7059
--experiment_id: 7060
- experiment_id: 8853
- experiment_id: 8854
- experiment_id: 8856
